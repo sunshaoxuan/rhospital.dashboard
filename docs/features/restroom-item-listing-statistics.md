@@ -76,4 +76,20 @@
 
 构建方式调整：本机 Docker Desktop 启动失败，日志明确 WSL 数据盘识别失败。停止扩大本机修复范围，使用现有统计节点 Docker 对 git archive 导出的已提交源码构建；不上传本地环境、数据或凭据。统计节点可用磁盘78.8GiB、可用内存约793MiB，构建仅涉及此应用，并核验构建期间服务健康。相同镜像用于两个节点。
 
-发布状态：待构建及切换。
+发布状态：2026-10-17 02:46 Asia/Tokyo，统计 API 和 ccnode 均已切换。真实页面和接口验收通过，发布回执为后续纯文档提交。
+
+## 生产发布验收
+
+- 版本与推送：PASS。功能提交5615134、发布指导提交153a94f5937881e651be1b6899fa3a5151f61fe1已推送 origin/main。运行镜像为 hospital-ops-dashboard:153a94f-toilet-barter-20261017，两个节点与隧道的镜像ID均为 e8adf576a80056767a6522098f5b1ffde26020f1c547b8534dc3b9ecb50e19ba。
+- 构建门禁：PASS。本地编译与92项测试通过，其中7项显式数据库测试跳过；相同源码在新镜像运行环境再次执行92项，85项通过、7项跳过。首次容器测试挂载缺少README与发布脚本，5项文件契约测试失败；补齐同一提交的只读测试上下文后通过，之后才进行服务切换。实现阶段的7项真实SQL验证结果继续有效。
+- 发布顺序及运行：PASS。统计 API 于02:42切换，ccnode页面于02:46切换；统计 API与隧道均 healthy，页面容器 running且healthz返回200。现有远端激活脚本完成健康门禁。应用和模板的容器SHA256与发布归档逐字节一致；Windows git archive导出的CRLF规范化为LF后，与提交Git blob一致。具体哈希见生产verification.json。
+- 数据链路：PASS。02:50真实HTTPS接口返回200，sourceError为空；副本 in_recovery、transaction_read_only均为true，接收状态streaming、未暂停、WAL积压0。页面显示换物挂单3条、卖出12件、求换7件；近14日成交1次、成交1件、支付1件、买家1家；组合表4行。两个真实降权挂单显示道具支付数量和1、0.5件支付道具每件商品的比例。
+- 认证边界：PASS。真实HTTPS未登录访问跳转登录页，未登录API与统计API无令牌访问均401。已授权只读验收会话由服务器为现有允许身份签名，仅在内存及临时浏览器上下文流转；未修改Firebase、允许名单或会话配置，未重新执行交互式Firebase登录。ccnode环境文件和隧道凭据在发布前后字节一致。
+- 浏览器功能：PASS。真实HTTPS、真实生产聚合数据，无请求拦截或合成注入；刷新、返回页签、主题切换正常，组合表4行。控制台错误0，失败网络请求0。真实最快消耗Top20没有道具支付样本，该状态沿用实现阶段的明确合成边界验证。
+- 几何：PASS。1440x1000、390x844、320x740各测量新增卡片及组合表71个区域，共213个；桌面实际字形余量最小9px，手机7px，满足原3px预算。页面无横向溢出，手机宽表可滚动到最右列，图表画布像素非空。新增内容均左对齐且无交互控件，居中、页码与热区预算不适用。完整边界见生产geometry.json。
+- 主Agent视觉：PASS。先检查三个视口整页，再查看原尺寸汇总、组合表左右端、真实支付明细和深色截图；未发现变更区域的文字遮挡、越界、破边或不合理对齐。截图来源为真实ccnode HTTPS环境，Chrome与Playwright，deviceScaleFactor=1；已向用户展示桌面整体和关键原尺寸局部。
+- Gemini外部复核：不可用。生产阶段模型目录请求及一次重试均因既有回环连接失败结束；未发送图片或修改网关，主Agent独立完成视觉验收。该项保留为外部证据限制。
+- 回滚准备：PASS。旧统计镜像保存在 rhospital-dashboard-rollback:toilet-statistics-20261017，旧ccnode镜像保存在 rhospital-dashboard-rollback:toilet-ccnode-20261017，均确认存在。需要恢复时在各节点应用目录用对应DASHBOARD_IMAGE运行 docker compose up -d --no-build；先恢复ccnode，再恢复统计API。无需数据库或配置回滚。
+- 清理与范围：本阶段新建的本地发布归档、远端构建目录和传输镜像包已清理；ccnode版本化Compose与激活脚本作为正式发布文件保留。首阶段被工具策略拒绝清理的本地临时目录继续记录为未完成，未绕过限制。未修改数据库结构或业务数据，未扩展产品范围。
+
+生产证据：本目录相邻 [production/verification.json](../evidence/restroom-item-statistics-20261017/production/verification.json)、[production/geometry.json](../evidence/restroom-item-statistics-20261017/production/geometry.json)，同目录保留各视口整体、首屏和原尺寸局部PNG。生产功能、运行版本、认证边界、浏览器功能、几何及主Agent视觉分别为PASS；外部视觉证据不可用、首阶段临时清理未完成单独保留，未计为通过。

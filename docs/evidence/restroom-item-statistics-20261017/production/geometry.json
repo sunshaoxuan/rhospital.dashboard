@@ -1,0 +1,6458 @@
+{
+  "method": "Browser Range character positions plus Canvas TextMetrics actualBoundingBox metrics using final computed font. Glyph baseline from fontBoundingBox metrics centered within character range. Standard background inner border inset 1px; final document CSS pixels at deviceScaleFactor=1.",
+  "budget": {
+    "minGlyphClearance": 3,
+    "centerError": "not applicable: all changed data is left aligned",
+    "newInteractiveControls": 0,
+    "hitRegion": "not applicable: changed metrics and cells are non-interactive"
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "documentOverflow": false,
+      "tableScrollable": false,
+      "rows": [
+        {
+          "text": "道具换物挂单",
+          "background": {
+            "left": 373.5,
+            "top": 177,
+            "right": 536.25,
+            "bottom": 333.171875
+          },
+          "inner": {
+            "left": 374.5,
+            "top": 178,
+            "right": 535.25,
+            "bottom": 332.171875
+          },
+          "glyph": {
+            "left": 390.5,
+            "right": 468.5,
+            "top": 198,
+            "bottom": 210
+          },
+          "clearance": {
+            "left": 16,
+            "right": 66.75,
+            "top": 20,
+            "bottom": 122.171875
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "3",
+          "background": {
+            "left": 373.5,
+            "top": 177,
+            "right": 536.25,
+            "bottom": 333.171875
+          },
+          "inner": {
+            "left": 374.5,
+            "top": 178,
+            "right": 535.25,
+            "bottom": 332.171875
+          },
+          "glyph": {
+            "left": 390.5,
+            "right": 407.5,
+            "top": 230,
+            "bottom": 253
+          },
+          "clearance": {
+            "left": 16,
+            "right": 127.75,
+            "top": 52,
+            "bottom": 79.171875
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出 12 件，求换 7 件",
+          "background": {
+            "left": 373.5,
+            "top": 177,
+            "right": 536.25,
+            "bottom": 333.171875
+          },
+          "inner": {
+            "left": 374.5,
+            "top": 178,
+            "right": 535.25,
+            "bottom": 332.171875
+          },
+          "glyph": {
+            "left": 390.5,
+            "right": 505.21875,
+            "top": 270,
+            "bottom": 282
+          },
+          "clearance": {
+            "left": 16,
+            "right": 30.03125,
+            "top": 92,
+            "bottom": 50.171875
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "近14日换物成交",
+          "background": {
+            "left": 550.25,
+            "top": 177,
+            "right": 713,
+            "bottom": 333.171875
+          },
+          "inner": {
+            "left": 551.25,
+            "top": 178,
+            "right": 712,
+            "bottom": 332.171875
+          },
+          "glyph": {
+            "left": 567.25,
+            "right": 659.671875,
+            "top": 198,
+            "bottom": 211
+          },
+          "clearance": {
+            "left": 16,
+            "right": 52.328125,
+            "top": 20,
+            "bottom": 121.171875
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 550.25,
+            "top": 177,
+            "right": 713,
+            "bottom": 333.171875
+          },
+          "inner": {
+            "left": 551.25,
+            "top": 178,
+            "right": 712,
+            "bottom": 332.171875
+          },
+          "glyph": {
+            "left": 569.25,
+            "right": 584.25,
+            "top": 230,
+            "bottom": 252
+          },
+          "clearance": {
+            "left": 18,
+            "right": 127.75,
+            "top": 52,
+            "bottom": 80.171875
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交 1 件，支付 1 件，买家 1 家",
+          "background": {
+            "left": 550.25,
+            "top": 177,
+            "right": 713,
+            "bottom": 333.171875
+          },
+          "inner": {
+            "left": 551.25,
+            "top": 178,
+            "right": 712,
+            "bottom": 332.171875
+          },
+          "glyph": {
+            "left": 567.25,
+            "right": 680.3125,
+            "top": 269,
+            "bottom": 298.390625
+          },
+          "clearance": {
+            "left": 16,
+            "right": 31.6875,
+            "top": 91,
+            "bottom": 33.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出道具 ID",
+          "background": {
+            "left": 37,
+            "top": 2498.53125,
+            "right": 156.03125,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 38,
+            "top": 2499.53125,
+            "right": 155.03125,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 47,
+            "right": 115.234375,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 39.796875,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出道具",
+          "background": {
+            "left": 156.03125,
+            "top": 2498.53125,
+            "right": 298.421875,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 157.03125,
+            "top": 2499.53125,
+            "right": 297.421875,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 166.03125,
+            "right": 218.03125,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 79.390625,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付道具 ID",
+          "background": {
+            "left": 298.421875,
+            "top": 2498.53125,
+            "right": 417.453125,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 299.421875,
+            "top": 2499.53125,
+            "right": 416.453125,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 308.421875,
+            "right": 376.65625,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 39.796875,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付道具",
+          "background": {
+            "left": 417.453125,
+            "top": 2498.53125,
+            "right": 531.734375,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 418.453125,
+            "top": 2499.53125,
+            "right": 530.734375,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 427.453125,
+            "right": 479.453125,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 51.28125,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "可售挂单",
+          "background": {
+            "left": 531.734375,
+            "top": 2498.53125,
+            "right": 628.53125,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 532.734375,
+            "top": 2499.53125,
+            "right": 627.53125,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 541.734375,
+            "right": 593.734375,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 33.796875,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "可售件数",
+          "background": {
+            "left": 628.53125,
+            "top": 2498.53125,
+            "right": 725.328125,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 629.53125,
+            "top": 2499.53125,
+            "right": 724.328125,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 638.53125,
+            "right": 691.53125,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 32.796875,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "求换件数",
+          "background": {
+            "left": 725.328125,
+            "top": 2498.53125,
+            "right": 822.125,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 726.328125,
+            "top": 2499.53125,
+            "right": 821.125,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 735.328125,
+            "right": 788.328125,
+            "top": 2513.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 32.796875,
+            "top": 14,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "滞销挂单",
+          "background": {
+            "left": 822.125,
+            "top": 2498.53125,
+            "right": 918.921875,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 823.125,
+            "top": 2499.53125,
+            "right": 917.921875,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 832.125,
+            "right": 884.125,
+            "top": 2513.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 33.796875,
+            "top": 14,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交次数",
+          "background": {
+            "left": 918.921875,
+            "top": 2498.53125,
+            "right": 1015.71875,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 919.921875,
+            "top": 2499.53125,
+            "right": 1014.71875,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 928.921875,
+            "right": 981.921875,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 32.796875,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交件数",
+          "background": {
+            "left": 1015.71875,
+            "top": 2498.53125,
+            "right": 1112.515625,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 1016.71875,
+            "top": 2499.53125,
+            "right": 1111.515625,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 1025.71875,
+            "right": 1078.71875,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 32.796875,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付件数",
+          "background": {
+            "left": 1112.515625,
+            "top": 2498.53125,
+            "right": 1209.3125,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 1113.515625,
+            "top": 2499.53125,
+            "right": 1208.3125,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 1122.515625,
+            "right": 1175.515625,
+            "top": 2513.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 32.796875,
+            "top": 14,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "买家医院",
+          "background": {
+            "left": 1209.3125,
+            "top": 2498.53125,
+            "right": 1306.109375,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 1210.3125,
+            "top": 2499.53125,
+            "right": 1305.109375,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 1219.3125,
+            "right": 1271.3125,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 33.796875,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交卖家",
+          "background": {
+            "left": 1306.109375,
+            "top": 2498.53125,
+            "right": 1403,
+            "bottom": 2540.03125
+          },
+          "inner": {
+            "left": 1307.109375,
+            "top": 2499.53125,
+            "right": 1402,
+            "bottom": 2539.03125
+          },
+          "glyph": {
+            "left": 1316.109375,
+            "right": 1368.109375,
+            "top": 2512.53125,
+            "bottom": 2526.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 33.890625,
+            "top": 13,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 37,
+            "top": 2540.03125,
+            "right": 156.03125,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 38,
+            "top": 2541.03125,
+            "right": 155.03125,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 47,
+            "right": 79.25,
+            "top": 2556.53125,
+            "bottom": 2569.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 75.78125,
+            "top": 15.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 156.03125,
+            "top": 2540.03125,
+            "right": 298.421875,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 157.03125,
+            "top": 2541.03125,
+            "right": 297.421875,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 166.03125,
+            "right": 231.03125,
+            "top": 2555.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 66.390625,
+            "top": 14.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,327",
+          "background": {
+            "left": 298.421875,
+            "top": 2540.03125,
+            "right": 417.453125,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 299.421875,
+            "top": 2541.03125,
+            "right": 416.453125,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 308.421875,
+            "right": 340.671875,
+            "top": 2556.53125,
+            "bottom": 2569.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 75.78125,
+            "top": 15.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "聪明胶囊",
+          "background": {
+            "left": 417.453125,
+            "top": 2540.03125,
+            "right": 531.734375,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 418.453125,
+            "top": 2541.03125,
+            "right": 530.734375,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 427.453125,
+            "right": 479.453125,
+            "top": 2555.53125,
+            "bottom": 2568.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 51.28125,
+            "top": 14.5,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 531.734375,
+            "top": 2540.03125,
+            "right": 628.53125,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 532.734375,
+            "top": 2541.03125,
+            "right": 627.53125,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 541.734375,
+            "right": 548.734375,
+            "top": 2556.53125,
+            "bottom": 2566.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "10",
+          "background": {
+            "left": 628.53125,
+            "top": 2540.03125,
+            "right": 725.328125,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 629.53125,
+            "top": 2541.03125,
+            "right": 724.328125,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 638.53125,
+            "right": 652.734375,
+            "top": 2556.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 71.59375,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "5",
+          "background": {
+            "left": 725.328125,
+            "top": 2540.03125,
+            "right": 822.125,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 726.328125,
+            "top": 2541.03125,
+            "right": 821.125,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 735.328125,
+            "right": 742.328125,
+            "top": 2556.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 822.125,
+            "top": 2540.03125,
+            "right": 918.921875,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 823.125,
+            "top": 2541.03125,
+            "right": 917.921875,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 832.125,
+            "right": 839.125,
+            "top": 2556.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 918.921875,
+            "top": 2540.03125,
+            "right": 1015.71875,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 919.921875,
+            "top": 2541.03125,
+            "right": 1014.71875,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 928.921875,
+            "right": 935.921875,
+            "top": 2556.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1015.71875,
+            "top": 2540.03125,
+            "right": 1112.515625,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 1016.71875,
+            "top": 2541.03125,
+            "right": 1111.515625,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 1025.71875,
+            "right": 1032.71875,
+            "top": 2556.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1112.515625,
+            "top": 2540.03125,
+            "right": 1209.3125,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 1113.515625,
+            "top": 2541.03125,
+            "right": 1208.3125,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 1122.515625,
+            "right": 1129.515625,
+            "top": 2556.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1209.3125,
+            "top": 2540.03125,
+            "right": 1306.109375,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 1210.3125,
+            "top": 2541.03125,
+            "right": 1305.109375,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 1219.3125,
+            "right": 1226.3125,
+            "top": 2556.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1306.109375,
+            "top": 2540.03125,
+            "right": 1403,
+            "bottom": 2582.03125
+          },
+          "inner": {
+            "left": 1307.109375,
+            "top": 2541.03125,
+            "right": 1402,
+            "bottom": 2581.03125
+          },
+          "glyph": {
+            "left": 1316.109375,
+            "right": 1323.109375,
+            "top": 2556.53125,
+            "bottom": 2567.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.890625,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,340",
+          "background": {
+            "left": 37,
+            "top": 2582.03125,
+            "right": 156.03125,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 38,
+            "top": 2583.03125,
+            "right": 155.03125,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 47,
+            "right": 79.25,
+            "top": 2598.53125,
+            "bottom": 2611.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 75.78125,
+            "top": 15.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "宅男病毒B",
+          "background": {
+            "left": 156.03125,
+            "top": 2582.03125,
+            "right": 298.421875,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 157.03125,
+            "top": 2583.03125,
+            "right": 297.421875,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 166.03125,
+            "right": 227.03125,
+            "top": 2597.53125,
+            "bottom": 2609.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 70.390625,
+            "top": 14.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 298.421875,
+            "top": 2582.03125,
+            "right": 417.453125,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 299.421875,
+            "top": 2583.03125,
+            "right": 416.453125,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 308.421875,
+            "right": 340.671875,
+            "top": 2598.53125,
+            "bottom": 2611.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 75.78125,
+            "top": 15.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 417.453125,
+            "top": 2582.03125,
+            "right": 531.734375,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 418.453125,
+            "top": 2583.03125,
+            "right": 530.734375,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 427.453125,
+            "right": 492.453125,
+            "top": 2597.53125,
+            "bottom": 2609.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 38.28125,
+            "top": 14.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 531.734375,
+            "top": 2582.03125,
+            "right": 628.53125,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 532.734375,
+            "top": 2583.03125,
+            "right": 627.53125,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 541.734375,
+            "right": 548.734375,
+            "top": 2598.53125,
+            "bottom": 2608.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 628.53125,
+            "top": 2582.03125,
+            "right": 725.328125,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 629.53125,
+            "top": 2583.03125,
+            "right": 724.328125,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 638.53125,
+            "right": 645.53125,
+            "top": 2598.53125,
+            "bottom": 2608.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 725.328125,
+            "top": 2582.03125,
+            "right": 822.125,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 726.328125,
+            "top": 2583.03125,
+            "right": 821.125,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 735.328125,
+            "right": 742.328125,
+            "top": 2598.53125,
+            "bottom": 2608.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 822.125,
+            "top": 2582.03125,
+            "right": 918.921875,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 823.125,
+            "top": 2583.03125,
+            "right": 917.921875,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 832.125,
+            "right": 839.125,
+            "top": 2598.53125,
+            "bottom": 2609.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 918.921875,
+            "top": 2582.03125,
+            "right": 1015.71875,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 919.921875,
+            "top": 2583.03125,
+            "right": 1014.71875,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 928.921875,
+            "right": 935.921875,
+            "top": 2598.53125,
+            "bottom": 2609.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1015.71875,
+            "top": 2582.03125,
+            "right": 1112.515625,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 1016.71875,
+            "top": 2583.03125,
+            "right": 1111.515625,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 1025.71875,
+            "right": 1032.71875,
+            "top": 2598.53125,
+            "bottom": 2609.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1112.515625,
+            "top": 2582.03125,
+            "right": 1209.3125,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 1113.515625,
+            "top": 2583.03125,
+            "right": 1208.3125,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 1122.515625,
+            "right": 1129.515625,
+            "top": 2598.53125,
+            "bottom": 2609.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1209.3125,
+            "top": 2582.03125,
+            "right": 1306.109375,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 1210.3125,
+            "top": 2583.03125,
+            "right": 1305.109375,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 1219.3125,
+            "right": 1226.3125,
+            "top": 2598.53125,
+            "bottom": 2609.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1306.109375,
+            "top": 2582.03125,
+            "right": 1403,
+            "bottom": 2624.03125
+          },
+          "inner": {
+            "left": 1307.109375,
+            "top": 2583.03125,
+            "right": 1402,
+            "bottom": 2623.03125
+          },
+          "glyph": {
+            "left": 1316.109375,
+            "right": 1323.109375,
+            "top": 2598.53125,
+            "bottom": 2609.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.890625,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,342",
+          "background": {
+            "left": 37,
+            "top": 2624.03125,
+            "right": 156.03125,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 38,
+            "top": 2625.03125,
+            "right": 155.03125,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 47,
+            "right": 79.25,
+            "top": 2640.53125,
+            "bottom": 2653.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 75.78125,
+            "top": 15.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "宅男病毒D",
+          "background": {
+            "left": 156.03125,
+            "top": 2624.03125,
+            "right": 298.421875,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 157.03125,
+            "top": 2625.03125,
+            "right": 297.421875,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 166.03125,
+            "right": 227.03125,
+            "top": 2639.53125,
+            "bottom": 2651.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 70.390625,
+            "top": 14.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 298.421875,
+            "top": 2624.03125,
+            "right": 417.453125,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 299.421875,
+            "top": 2625.03125,
+            "right": 416.453125,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 308.421875,
+            "right": 340.671875,
+            "top": 2640.53125,
+            "bottom": 2653.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 75.78125,
+            "top": 15.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 417.453125,
+            "top": 2624.03125,
+            "right": 531.734375,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 418.453125,
+            "top": 2625.03125,
+            "right": 530.734375,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 427.453125,
+            "right": 492.453125,
+            "top": 2639.53125,
+            "bottom": 2651.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 38.28125,
+            "top": 14.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 531.734375,
+            "top": 2624.03125,
+            "right": 628.53125,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 532.734375,
+            "top": 2625.03125,
+            "right": 627.53125,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 541.734375,
+            "right": 548.734375,
+            "top": 2640.53125,
+            "bottom": 2650.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 628.53125,
+            "top": 2624.03125,
+            "right": 725.328125,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 629.53125,
+            "top": 2625.03125,
+            "right": 724.328125,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 638.53125,
+            "right": 645.53125,
+            "top": 2640.53125,
+            "bottom": 2650.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 725.328125,
+            "top": 2624.03125,
+            "right": 822.125,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 726.328125,
+            "top": 2625.03125,
+            "right": 821.125,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 735.328125,
+            "right": 742.328125,
+            "top": 2640.53125,
+            "bottom": 2650.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 822.125,
+            "top": 2624.03125,
+            "right": 918.921875,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 823.125,
+            "top": 2625.03125,
+            "right": 917.921875,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 832.125,
+            "right": 839.125,
+            "top": 2640.53125,
+            "bottom": 2651.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 918.921875,
+            "top": 2624.03125,
+            "right": 1015.71875,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 919.921875,
+            "top": 2625.03125,
+            "right": 1014.71875,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 928.921875,
+            "right": 935.921875,
+            "top": 2640.53125,
+            "bottom": 2651.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1015.71875,
+            "top": 2624.03125,
+            "right": 1112.515625,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 1016.71875,
+            "top": 2625.03125,
+            "right": 1111.515625,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 1025.71875,
+            "right": 1032.71875,
+            "top": 2640.53125,
+            "bottom": 2651.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1112.515625,
+            "top": 2624.03125,
+            "right": 1209.3125,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 1113.515625,
+            "top": 2625.03125,
+            "right": 1208.3125,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 1122.515625,
+            "right": 1129.515625,
+            "top": 2640.53125,
+            "bottom": 2651.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1209.3125,
+            "top": 2624.03125,
+            "right": 1306.109375,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 1210.3125,
+            "top": 2625.03125,
+            "right": 1305.109375,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 1219.3125,
+            "right": 1226.3125,
+            "top": 2640.53125,
+            "bottom": 2651.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1306.109375,
+            "top": 2624.03125,
+            "right": 1403,
+            "bottom": 2666.03125
+          },
+          "inner": {
+            "left": 1307.109375,
+            "top": 2625.03125,
+            "right": 1402,
+            "bottom": 2665.03125
+          },
+          "glyph": {
+            "left": 1316.109375,
+            "right": 1323.109375,
+            "top": 2640.53125,
+            "bottom": 2651.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.890625,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,346",
+          "background": {
+            "left": 37,
+            "top": 2666.03125,
+            "right": 156.03125,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 38,
+            "top": 2667.03125,
+            "right": 155.03125,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 47,
+            "right": 79.25,
+            "top": 2682.53125,
+            "bottom": 2695.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 75.78125,
+            "top": 15.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "美女隐身病毒A",
+          "background": {
+            "left": 156.03125,
+            "top": 2666.03125,
+            "right": 298.421875,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 157.03125,
+            "top": 2667.03125,
+            "right": 297.421875,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 166.03125,
+            "right": 253.03125,
+            "top": 2681.53125,
+            "bottom": 2694.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 44.390625,
+            "top": 14.5,
+            "bottom": 12.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 298.421875,
+            "top": 2666.03125,
+            "right": 417.453125,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 299.421875,
+            "top": 2667.03125,
+            "right": 416.453125,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 308.421875,
+            "right": 340.671875,
+            "top": 2682.53125,
+            "bottom": 2695.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 75.78125,
+            "top": 15.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 417.453125,
+            "top": 2666.03125,
+            "right": 531.734375,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 418.453125,
+            "top": 2667.03125,
+            "right": 530.734375,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 427.453125,
+            "right": 492.453125,
+            "top": 2681.53125,
+            "bottom": 2693.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 38.28125,
+            "top": 14.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 531.734375,
+            "top": 2666.03125,
+            "right": 628.53125,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 532.734375,
+            "top": 2667.03125,
+            "right": 627.53125,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 541.734375,
+            "right": 548.734375,
+            "top": 2682.53125,
+            "bottom": 2693.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 628.53125,
+            "top": 2666.03125,
+            "right": 725.328125,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 629.53125,
+            "top": 2667.03125,
+            "right": 724.328125,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 638.53125,
+            "right": 645.53125,
+            "top": 2682.53125,
+            "bottom": 2693.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 725.328125,
+            "top": 2666.03125,
+            "right": 822.125,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 726.328125,
+            "top": 2667.03125,
+            "right": 821.125,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 735.328125,
+            "right": 742.328125,
+            "top": 2682.53125,
+            "bottom": 2693.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 822.125,
+            "top": 2666.03125,
+            "right": 918.921875,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 823.125,
+            "top": 2667.03125,
+            "right": 917.921875,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 832.125,
+            "right": 839.125,
+            "top": 2682.53125,
+            "bottom": 2693.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 13.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 918.921875,
+            "top": 2666.03125,
+            "right": 1015.71875,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 919.921875,
+            "top": 2667.03125,
+            "right": 1014.71875,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 928.921875,
+            "right": 935.921875,
+            "top": 2682.53125,
+            "bottom": 2692.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 1015.71875,
+            "top": 2666.03125,
+            "right": 1112.515625,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 1016.71875,
+            "top": 2667.03125,
+            "right": 1111.515625,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 1025.71875,
+            "right": 1032.71875,
+            "top": 2682.53125,
+            "bottom": 2692.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 1112.515625,
+            "top": 2666.03125,
+            "right": 1209.3125,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 1113.515625,
+            "top": 2667.03125,
+            "right": 1208.3125,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 1122.515625,
+            "right": 1129.515625,
+            "top": 2682.53125,
+            "bottom": 2692.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 1209.3125,
+            "top": 2666.03125,
+            "right": 1306.109375,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 1210.3125,
+            "top": 2667.03125,
+            "right": 1305.109375,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 1219.3125,
+            "right": 1226.3125,
+            "top": 2682.53125,
+            "bottom": 2692.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.796875,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 1306.109375,
+            "top": 2666.03125,
+            "right": 1403,
+            "bottom": 2708.03125
+          },
+          "inner": {
+            "left": 1307.109375,
+            "top": 2667.03125,
+            "right": 1402,
+            "bottom": 2707.03125
+          },
+          "glyph": {
+            "left": 1316.109375,
+            "right": 1323.109375,
+            "top": 2682.53125,
+            "bottom": 2692.53125
+          },
+          "clearance": {
+            "left": 9,
+            "right": 78.890625,
+            "top": 15.5,
+            "bottom": 14.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        }
+      ],
+      "minimumClearance": 9,
+      "canvasPixels": [
+        {
+          "id": "toiletDailyChart",
+          "coloredPixels": 35342
+        },
+        {
+          "id": "toiletAgingChart",
+          "coloredPixels": 11005
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "documentOverflow": false,
+      "tableScrollable": true,
+      "rows": [
+        {
+          "text": "道具换物挂单",
+          "background": {
+            "left": 12,
+            "top": 404.953125,
+            "right": 378,
+            "bottom": 507.734375
+          },
+          "inner": {
+            "left": 13,
+            "top": 405.953125,
+            "right": 377,
+            "bottom": 506.734375
+          },
+          "glyph": {
+            "left": 25,
+            "right": 97,
+            "top": 420.953125,
+            "bottom": 432.953125
+          },
+          "clearance": {
+            "left": 12,
+            "right": 280,
+            "top": 15,
+            "bottom": 73.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "3",
+          "background": {
+            "left": 12,
+            "top": 404.953125,
+            "right": 378,
+            "bottom": 507.734375
+          },
+          "inner": {
+            "left": 13,
+            "top": 405.953125,
+            "right": 377,
+            "bottom": 506.734375
+          },
+          "glyph": {
+            "left": 25,
+            "right": 39,
+            "top": 447.953125,
+            "bottom": 466.953125
+          },
+          "clearance": {
+            "left": 12,
+            "right": 338,
+            "top": 42,
+            "bottom": 39.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出 12 件，求换 7 件",
+          "background": {
+            "left": 12,
+            "top": 404.953125,
+            "right": 378,
+            "bottom": 507.734375
+          },
+          "inner": {
+            "left": 13,
+            "top": 405.953125,
+            "right": 377,
+            "bottom": 506.734375
+          },
+          "glyph": {
+            "left": 25,
+            "right": 139.71875,
+            "top": 481.34375,
+            "bottom": 493.34375
+          },
+          "clearance": {
+            "left": 12,
+            "right": 237.28125,
+            "top": 75.390625,
+            "bottom": 13.390625
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "近14日换物成交",
+          "background": {
+            "left": 12,
+            "top": 517.734375,
+            "right": 378,
+            "bottom": 620.515625
+          },
+          "inner": {
+            "left": 13,
+            "top": 518.734375,
+            "right": 377,
+            "bottom": 619.515625
+          },
+          "glyph": {
+            "left": 25,
+            "right": 110.3125,
+            "top": 533.734375,
+            "bottom": 545.734375
+          },
+          "clearance": {
+            "left": 12,
+            "right": 266.6875,
+            "top": 15,
+            "bottom": 73.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 12,
+            "top": 517.734375,
+            "right": 378,
+            "bottom": 620.515625
+          },
+          "inner": {
+            "left": 13,
+            "top": 518.734375,
+            "right": 377,
+            "bottom": 619.515625
+          },
+          "glyph": {
+            "left": 26,
+            "right": 38,
+            "top": 560.734375,
+            "bottom": 578.734375
+          },
+          "clearance": {
+            "left": 13,
+            "right": 339,
+            "top": 42,
+            "bottom": 40.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交 1 件，支付 1 件，买家 1 家",
+          "background": {
+            "left": 12,
+            "top": 517.734375,
+            "right": 378,
+            "bottom": 620.515625
+          },
+          "inner": {
+            "left": 13,
+            "top": 518.734375,
+            "right": 377,
+            "bottom": 619.515625
+          },
+          "glyph": {
+            "left": 25,
+            "right": 193.09375,
+            "top": 593.125,
+            "bottom": 606.125
+          },
+          "clearance": {
+            "left": 12,
+            "right": 183.90625,
+            "top": 74.390625,
+            "bottom": 13.390625
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出道具 ID",
+          "background": {
+            "left": 25,
+            "top": 3793.765625,
+            "right": 126.5,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 26,
+            "top": 3794.765625,
+            "right": 125.5,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 33,
+            "right": 96.671875,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.828125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出道具",
+          "background": {
+            "left": 126.5,
+            "top": 3793.765625,
+            "right": 248.53125,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3794.765625,
+            "right": 247.53125,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 182.5,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.03125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付道具 ID",
+          "background": {
+            "left": 248.53125,
+            "top": 3793.765625,
+            "right": 350.03125,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3794.765625,
+            "right": 349.03125,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 320.203125,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.828125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付道具",
+          "background": {
+            "left": 350.03125,
+            "top": 3793.765625,
+            "right": 447.34375,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3794.765625,
+            "right": 446.34375,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 406.03125,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 40.3125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "可售挂单",
+          "background": {
+            "left": 447.34375,
+            "top": 3793.765625,
+            "right": 529.296875,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3794.765625,
+            "right": 528.296875,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 503.34375,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 24.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "可售件数",
+          "background": {
+            "left": 529.296875,
+            "top": 3793.765625,
+            "right": 611.25,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3794.765625,
+            "right": 610.25,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 586.296875,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "求换件数",
+          "background": {
+            "left": 611.25,
+            "top": 3793.765625,
+            "right": 693.203125,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3794.765625,
+            "right": 692.203125,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 668.25,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "滞销挂单",
+          "background": {
+            "left": 693.203125,
+            "top": 3793.765625,
+            "right": 775.15625,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3794.765625,
+            "right": 774.15625,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 749.203125,
+            "top": 3805.765625,
+            "bottom": 3817.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 24.953125,
+            "top": 11,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交次数",
+          "background": {
+            "left": 775.15625,
+            "top": 3793.765625,
+            "right": 857.109375,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3794.765625,
+            "right": 856.109375,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 832.15625,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交件数",
+          "background": {
+            "left": 857.109375,
+            "top": 3793.765625,
+            "right": 939.0625,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3794.765625,
+            "right": 938.0625,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 914.109375,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付件数",
+          "background": {
+            "left": 939.0625,
+            "top": 3793.765625,
+            "right": 1021.015625,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3794.765625,
+            "right": 1020.015625,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 996.0625,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "买家医院",
+          "background": {
+            "left": 1021.015625,
+            "top": 3793.765625,
+            "right": 1102.96875,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3794.765625,
+            "right": 1101.96875,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1077.015625,
+            "top": 3805.765625,
+            "bottom": 3817.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 24.953125,
+            "top": 11,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交卖家",
+          "background": {
+            "left": 1102.96875,
+            "top": 3793.765625,
+            "right": 1185,
+            "bottom": 3829.265625
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3794.765625,
+            "right": 1184,
+            "bottom": 3828.265625
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1158.96875,
+            "top": 3805.765625,
+            "bottom": 3818.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 25.03125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 25,
+            "top": 3829.265625,
+            "right": 126.5,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 26,
+            "top": 3830.265625,
+            "right": 125.5,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 33,
+            "right": 63.3125,
+            "top": 3843.765625,
+            "bottom": 3855.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 126.5,
+            "top": 3829.265625,
+            "right": 248.53125,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3830.265625,
+            "right": 247.53125,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 194.5,
+            "top": 3842.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 53.03125,
+            "top": 12.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,327",
+          "background": {
+            "left": 248.53125,
+            "top": 3829.265625,
+            "right": 350.03125,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3830.265625,
+            "right": 349.03125,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 286.84375,
+            "top": 3843.765625,
+            "bottom": 3855.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "聪明胶囊",
+          "background": {
+            "left": 350.03125,
+            "top": 3829.265625,
+            "right": 447.34375,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3830.265625,
+            "right": 446.34375,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 406.03125,
+            "top": 3841.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 40.3125,
+            "top": 11.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 447.34375,
+            "top": 3829.265625,
+            "right": 529.296875,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3830.265625,
+            "right": 528.296875,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 462.34375,
+            "top": 3843.765625,
+            "bottom": 3852.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "10",
+          "background": {
+            "left": 529.296875,
+            "top": 3829.265625,
+            "right": 611.25,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3830.265625,
+            "right": 610.25,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 550.953125,
+            "top": 3843.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 59.296875,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "5",
+          "background": {
+            "left": 611.25,
+            "top": 3829.265625,
+            "right": 693.203125,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3830.265625,
+            "right": 692.203125,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 626.25,
+            "top": 3843.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 693.203125,
+            "top": 3829.265625,
+            "right": 775.15625,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3830.265625,
+            "right": 774.15625,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 708.203125,
+            "top": 3843.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 775.15625,
+            "top": 3829.265625,
+            "right": 857.109375,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3830.265625,
+            "right": 856.109375,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 790.15625,
+            "top": 3843.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 857.109375,
+            "top": 3829.265625,
+            "right": 939.0625,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3830.265625,
+            "right": 938.0625,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 872.109375,
+            "top": 3843.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 939.0625,
+            "top": 3829.265625,
+            "right": 1021.015625,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3830.265625,
+            "right": 1020.015625,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 954.0625,
+            "top": 3843.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1021.015625,
+            "top": 3829.265625,
+            "right": 1102.96875,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3830.265625,
+            "right": 1101.96875,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1036.015625,
+            "top": 3843.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1102.96875,
+            "top": 3829.265625,
+            "right": 1185,
+            "bottom": 3865.265625
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3830.265625,
+            "right": 1184,
+            "bottom": 3864.265625
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1117.96875,
+            "top": 3843.765625,
+            "bottom": 3853.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 66.03125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,340",
+          "background": {
+            "left": 25,
+            "top": 3865.265625,
+            "right": 126.5,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 26,
+            "top": 3866.265625,
+            "right": 125.5,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 33,
+            "right": 63.3125,
+            "top": 3879.765625,
+            "bottom": 3891.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "宅男病毒B",
+          "background": {
+            "left": 126.5,
+            "top": 3865.265625,
+            "right": 248.53125,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3866.265625,
+            "right": 247.53125,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 190.5,
+            "top": 3877.765625,
+            "bottom": 3889.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 57.03125,
+            "top": 11.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 248.53125,
+            "top": 3865.265625,
+            "right": 350.03125,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3866.265625,
+            "right": 349.03125,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 286.84375,
+            "top": 3879.765625,
+            "bottom": 3891.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 350.03125,
+            "top": 3865.265625,
+            "right": 447.34375,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3866.265625,
+            "right": 446.34375,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 418.03125,
+            "top": 3878.765625,
+            "bottom": 3889.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.3125,
+            "top": 12.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 447.34375,
+            "top": 3865.265625,
+            "right": 529.296875,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3866.265625,
+            "right": 528.296875,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 462.34375,
+            "top": 3879.765625,
+            "bottom": 3888.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 529.296875,
+            "top": 3865.265625,
+            "right": 611.25,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3866.265625,
+            "right": 610.25,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 544.296875,
+            "top": 3879.765625,
+            "bottom": 3888.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 611.25,
+            "top": 3865.265625,
+            "right": 693.203125,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3866.265625,
+            "right": 692.203125,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 626.25,
+            "top": 3879.765625,
+            "bottom": 3888.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 693.203125,
+            "top": 3865.265625,
+            "right": 775.15625,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3866.265625,
+            "right": 774.15625,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 708.203125,
+            "top": 3879.765625,
+            "bottom": 3889.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 775.15625,
+            "top": 3865.265625,
+            "right": 857.109375,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3866.265625,
+            "right": 856.109375,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 790.15625,
+            "top": 3879.765625,
+            "bottom": 3889.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 857.109375,
+            "top": 3865.265625,
+            "right": 939.0625,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3866.265625,
+            "right": 938.0625,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 872.109375,
+            "top": 3879.765625,
+            "bottom": 3889.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 939.0625,
+            "top": 3865.265625,
+            "right": 1021.015625,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3866.265625,
+            "right": 1020.015625,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 954.0625,
+            "top": 3879.765625,
+            "bottom": 3889.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1021.015625,
+            "top": 3865.265625,
+            "right": 1102.96875,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3866.265625,
+            "right": 1101.96875,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1036.015625,
+            "top": 3879.765625,
+            "bottom": 3889.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1102.96875,
+            "top": 3865.265625,
+            "right": 1185,
+            "bottom": 3901.265625
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3866.265625,
+            "right": 1184,
+            "bottom": 3900.265625
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1117.96875,
+            "top": 3879.765625,
+            "bottom": 3889.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 66.03125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,342",
+          "background": {
+            "left": 25,
+            "top": 3901.265625,
+            "right": 126.5,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 26,
+            "top": 3902.265625,
+            "right": 125.5,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 33,
+            "right": 63.3125,
+            "top": 3915.765625,
+            "bottom": 3927.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "宅男病毒D",
+          "background": {
+            "left": 126.5,
+            "top": 3901.265625,
+            "right": 248.53125,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3902.265625,
+            "right": 247.53125,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 190.5,
+            "top": 3913.765625,
+            "bottom": 3925.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 57.03125,
+            "top": 11.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 248.53125,
+            "top": 3901.265625,
+            "right": 350.03125,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3902.265625,
+            "right": 349.03125,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 286.84375,
+            "top": 3915.765625,
+            "bottom": 3927.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 350.03125,
+            "top": 3901.265625,
+            "right": 447.34375,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3902.265625,
+            "right": 446.34375,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 418.03125,
+            "top": 3914.765625,
+            "bottom": 3925.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.3125,
+            "top": 12.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 447.34375,
+            "top": 3901.265625,
+            "right": 529.296875,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3902.265625,
+            "right": 528.296875,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 462.34375,
+            "top": 3915.765625,
+            "bottom": 3924.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 529.296875,
+            "top": 3901.265625,
+            "right": 611.25,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3902.265625,
+            "right": 610.25,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 544.296875,
+            "top": 3915.765625,
+            "bottom": 3924.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 611.25,
+            "top": 3901.265625,
+            "right": 693.203125,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3902.265625,
+            "right": 692.203125,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 626.25,
+            "top": 3915.765625,
+            "bottom": 3924.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 693.203125,
+            "top": 3901.265625,
+            "right": 775.15625,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3902.265625,
+            "right": 774.15625,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 708.203125,
+            "top": 3915.765625,
+            "bottom": 3925.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 775.15625,
+            "top": 3901.265625,
+            "right": 857.109375,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3902.265625,
+            "right": 856.109375,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 790.15625,
+            "top": 3915.765625,
+            "bottom": 3925.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 857.109375,
+            "top": 3901.265625,
+            "right": 939.0625,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3902.265625,
+            "right": 938.0625,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 872.109375,
+            "top": 3915.765625,
+            "bottom": 3925.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 939.0625,
+            "top": 3901.265625,
+            "right": 1021.015625,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3902.265625,
+            "right": 1020.015625,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 954.0625,
+            "top": 3915.765625,
+            "bottom": 3925.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1021.015625,
+            "top": 3901.265625,
+            "right": 1102.96875,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3902.265625,
+            "right": 1101.96875,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1036.015625,
+            "top": 3915.765625,
+            "bottom": 3925.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1102.96875,
+            "top": 3901.265625,
+            "right": 1185,
+            "bottom": 3937.265625
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3902.265625,
+            "right": 1184,
+            "bottom": 3936.265625
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1117.96875,
+            "top": 3915.765625,
+            "bottom": 3925.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 66.03125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,346",
+          "background": {
+            "left": 25,
+            "top": 3937.265625,
+            "right": 126.5,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 26,
+            "top": 3938.265625,
+            "right": 125.5,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 33,
+            "right": 63.3125,
+            "top": 3951.765625,
+            "bottom": 3963.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "美女隐身病毒A",
+          "background": {
+            "left": 126.5,
+            "top": 3937.265625,
+            "right": 248.53125,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3938.265625,
+            "right": 247.53125,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 214.5,
+            "top": 3949.765625,
+            "bottom": 3961.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 33.03125,
+            "top": 11.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 248.53125,
+            "top": 3937.265625,
+            "right": 350.03125,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3938.265625,
+            "right": 349.03125,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 286.84375,
+            "top": 3951.765625,
+            "bottom": 3963.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 350.03125,
+            "top": 3937.265625,
+            "right": 447.34375,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3938.265625,
+            "right": 446.34375,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 418.03125,
+            "top": 3950.765625,
+            "bottom": 3961.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.3125,
+            "top": 12.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 447.34375,
+            "top": 3937.265625,
+            "right": 529.296875,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3938.265625,
+            "right": 528.296875,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 462.34375,
+            "top": 3951.765625,
+            "bottom": 3961.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 529.296875,
+            "top": 3937.265625,
+            "right": 611.25,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3938.265625,
+            "right": 610.25,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 544.296875,
+            "top": 3951.765625,
+            "bottom": 3961.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 611.25,
+            "top": 3937.265625,
+            "right": 693.203125,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3938.265625,
+            "right": 692.203125,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 626.25,
+            "top": 3951.765625,
+            "bottom": 3961.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 693.203125,
+            "top": 3937.265625,
+            "right": 775.15625,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3938.265625,
+            "right": 774.15625,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 708.203125,
+            "top": 3951.765625,
+            "bottom": 3961.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 775.15625,
+            "top": 3937.265625,
+            "right": 857.109375,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3938.265625,
+            "right": 856.109375,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 790.15625,
+            "top": 3951.765625,
+            "bottom": 3960.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 857.109375,
+            "top": 3937.265625,
+            "right": 939.0625,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3938.265625,
+            "right": 938.0625,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 872.109375,
+            "top": 3951.765625,
+            "bottom": 3960.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 939.0625,
+            "top": 3937.265625,
+            "right": 1021.015625,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3938.265625,
+            "right": 1020.015625,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 954.0625,
+            "top": 3951.765625,
+            "bottom": 3960.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 1021.015625,
+            "top": 3937.265625,
+            "right": 1102.96875,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3938.265625,
+            "right": 1101.96875,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1036.015625,
+            "top": 3951.765625,
+            "bottom": 3960.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 1102.96875,
+            "top": 3937.265625,
+            "right": 1185,
+            "bottom": 3973.265625
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3938.265625,
+            "right": 1184,
+            "bottom": 3972.265625
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1117.96875,
+            "top": 3951.765625,
+            "bottom": 3960.765625
+          },
+          "clearance": {
+            "left": 7,
+            "right": 66.03125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        }
+      ],
+      "minimumClearance": 7,
+      "canvasPixels": [
+        {
+          "id": "toiletDailyChart",
+          "coloredPixels": 10972
+        },
+        {
+          "id": "toiletAgingChart",
+          "coloredPixels": 4585
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "documentOverflow": false,
+      "tableScrollable": true,
+      "rows": [
+        {
+          "text": "道具换物挂单",
+          "background": {
+            "left": 12,
+            "top": 423.953125,
+            "right": 308,
+            "bottom": 526.734375
+          },
+          "inner": {
+            "left": 13,
+            "top": 424.953125,
+            "right": 307,
+            "bottom": 525.734375
+          },
+          "glyph": {
+            "left": 25,
+            "right": 97,
+            "top": 439.953125,
+            "bottom": 451.953125
+          },
+          "clearance": {
+            "left": 12,
+            "right": 210,
+            "top": 15,
+            "bottom": 73.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "3",
+          "background": {
+            "left": 12,
+            "top": 423.953125,
+            "right": 308,
+            "bottom": 526.734375
+          },
+          "inner": {
+            "left": 13,
+            "top": 424.953125,
+            "right": 307,
+            "bottom": 525.734375
+          },
+          "glyph": {
+            "left": 25,
+            "right": 39,
+            "top": 466.953125,
+            "bottom": 485.953125
+          },
+          "clearance": {
+            "left": 12,
+            "right": 268,
+            "top": 42,
+            "bottom": 39.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出 12 件，求换 7 件",
+          "background": {
+            "left": 12,
+            "top": 423.953125,
+            "right": 308,
+            "bottom": 526.734375
+          },
+          "inner": {
+            "left": 13,
+            "top": 424.953125,
+            "right": 307,
+            "bottom": 525.734375
+          },
+          "glyph": {
+            "left": 25,
+            "right": 139.71875,
+            "top": 500.34375,
+            "bottom": 512.34375
+          },
+          "clearance": {
+            "left": 12,
+            "right": 167.28125,
+            "top": 75.390625,
+            "bottom": 13.390625
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "近14日换物成交",
+          "background": {
+            "left": 12,
+            "top": 536.734375,
+            "right": 308,
+            "bottom": 639.515625
+          },
+          "inner": {
+            "left": 13,
+            "top": 537.734375,
+            "right": 307,
+            "bottom": 638.515625
+          },
+          "glyph": {
+            "left": 25,
+            "right": 110.3125,
+            "top": 552.734375,
+            "bottom": 564.734375
+          },
+          "clearance": {
+            "left": 12,
+            "right": 196.6875,
+            "top": 15,
+            "bottom": 73.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 12,
+            "top": 536.734375,
+            "right": 308,
+            "bottom": 639.515625
+          },
+          "inner": {
+            "left": 13,
+            "top": 537.734375,
+            "right": 307,
+            "bottom": 638.515625
+          },
+          "glyph": {
+            "left": 26,
+            "right": 38,
+            "top": 579.734375,
+            "bottom": 597.734375
+          },
+          "clearance": {
+            "left": 13,
+            "right": 269,
+            "top": 42,
+            "bottom": 40.78125
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交 1 件，支付 1 件，买家 1 家",
+          "background": {
+            "left": 12,
+            "top": 536.734375,
+            "right": 308,
+            "bottom": 639.515625
+          },
+          "inner": {
+            "left": 13,
+            "top": 537.734375,
+            "right": 307,
+            "bottom": 638.515625
+          },
+          "glyph": {
+            "left": 25,
+            "right": 193.09375,
+            "top": 612.125,
+            "bottom": 625.125
+          },
+          "clearance": {
+            "left": 12,
+            "right": 113.90625,
+            "top": 74.390625,
+            "bottom": 13.390625
+          },
+          "alignment": "start",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出道具 ID",
+          "background": {
+            "left": 25,
+            "top": 3847.546875,
+            "right": 126.5,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 26,
+            "top": 3848.546875,
+            "right": 125.5,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 33,
+            "right": 96.671875,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.828125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "卖出道具",
+          "background": {
+            "left": 126.5,
+            "top": 3847.546875,
+            "right": 248.53125,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3848.546875,
+            "right": 247.53125,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 182.5,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.03125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付道具 ID",
+          "background": {
+            "left": 248.53125,
+            "top": 3847.546875,
+            "right": 350.03125,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3848.546875,
+            "right": 349.03125,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 320.203125,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.828125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付道具",
+          "background": {
+            "left": 350.03125,
+            "top": 3847.546875,
+            "right": 447.34375,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3848.546875,
+            "right": 446.34375,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 406.03125,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 40.3125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "可售挂单",
+          "background": {
+            "left": 447.34375,
+            "top": 3847.546875,
+            "right": 529.296875,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3848.546875,
+            "right": 528.296875,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 503.34375,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 24.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "可售件数",
+          "background": {
+            "left": 529.296875,
+            "top": 3847.546875,
+            "right": 611.25,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3848.546875,
+            "right": 610.25,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 586.296875,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "求换件数",
+          "background": {
+            "left": 611.25,
+            "top": 3847.546875,
+            "right": 693.203125,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3848.546875,
+            "right": 692.203125,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 668.25,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "滞销挂单",
+          "background": {
+            "left": 693.203125,
+            "top": 3847.546875,
+            "right": 775.15625,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3848.546875,
+            "right": 774.15625,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 749.203125,
+            "top": 3859.546875,
+            "bottom": 3871.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 24.953125,
+            "top": 11,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交次数",
+          "background": {
+            "left": 775.15625,
+            "top": 3847.546875,
+            "right": 857.109375,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3848.546875,
+            "right": 856.109375,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 832.15625,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交件数",
+          "background": {
+            "left": 857.109375,
+            "top": 3847.546875,
+            "right": 939.0625,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3848.546875,
+            "right": 938.0625,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 914.109375,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "支付件数",
+          "background": {
+            "left": 939.0625,
+            "top": 3847.546875,
+            "right": 1021.015625,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3848.546875,
+            "right": 1020.015625,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 996.0625,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 23.953125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "买家医院",
+          "background": {
+            "left": 1021.015625,
+            "top": 3847.546875,
+            "right": 1102.96875,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3848.546875,
+            "right": 1101.96875,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1077.015625,
+            "top": 3859.546875,
+            "bottom": 3871.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 24.953125,
+            "top": 11,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "成交卖家",
+          "background": {
+            "left": 1102.96875,
+            "top": 3847.546875,
+            "right": 1185,
+            "bottom": 3883.046875
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3848.546875,
+            "right": 1184,
+            "bottom": 3882.046875
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1158.96875,
+            "top": 3859.546875,
+            "bottom": 3872.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 25.03125,
+            "top": 11,
+            "bottom": 9.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 25,
+            "top": 3883.046875,
+            "right": 126.5,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 26,
+            "top": 3884.046875,
+            "right": 125.5,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 33,
+            "right": 63.3125,
+            "top": 3897.546875,
+            "bottom": 3909.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 126.5,
+            "top": 3883.046875,
+            "right": 248.53125,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3884.046875,
+            "right": 247.53125,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 194.5,
+            "top": 3896.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 53.03125,
+            "top": 12.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,327",
+          "background": {
+            "left": 248.53125,
+            "top": 3883.046875,
+            "right": 350.03125,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3884.046875,
+            "right": 349.03125,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 286.84375,
+            "top": 3897.546875,
+            "bottom": 3909.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "聪明胶囊",
+          "background": {
+            "left": 350.03125,
+            "top": 3883.046875,
+            "right": 447.34375,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3884.046875,
+            "right": 446.34375,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 406.03125,
+            "top": 3895.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 40.3125,
+            "top": 11.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 447.34375,
+            "top": 3883.046875,
+            "right": 529.296875,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3884.046875,
+            "right": 528.296875,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 462.34375,
+            "top": 3897.546875,
+            "bottom": 3906.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "10",
+          "background": {
+            "left": 529.296875,
+            "top": 3883.046875,
+            "right": 611.25,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3884.046875,
+            "right": 610.25,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 550.953125,
+            "top": 3897.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 59.296875,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "5",
+          "background": {
+            "left": 611.25,
+            "top": 3883.046875,
+            "right": 693.203125,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3884.046875,
+            "right": 692.203125,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 626.25,
+            "top": 3897.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 693.203125,
+            "top": 3883.046875,
+            "right": 775.15625,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3884.046875,
+            "right": 774.15625,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 708.203125,
+            "top": 3897.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 775.15625,
+            "top": 3883.046875,
+            "right": 857.109375,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3884.046875,
+            "right": 856.109375,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 790.15625,
+            "top": 3897.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 857.109375,
+            "top": 3883.046875,
+            "right": 939.0625,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3884.046875,
+            "right": 938.0625,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 872.109375,
+            "top": 3897.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 939.0625,
+            "top": 3883.046875,
+            "right": 1021.015625,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3884.046875,
+            "right": 1020.015625,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 954.0625,
+            "top": 3897.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1021.015625,
+            "top": 3883.046875,
+            "right": 1102.96875,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3884.046875,
+            "right": 1101.96875,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1036.015625,
+            "top": 3897.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1102.96875,
+            "top": 3883.046875,
+            "right": 1185,
+            "bottom": 3919.046875
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3884.046875,
+            "right": 1184,
+            "bottom": 3918.046875
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1117.96875,
+            "top": 3897.546875,
+            "bottom": 3907.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 66.03125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,340",
+          "background": {
+            "left": 25,
+            "top": 3919.046875,
+            "right": 126.5,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 26,
+            "top": 3920.046875,
+            "right": 125.5,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 33,
+            "right": 63.3125,
+            "top": 3933.546875,
+            "bottom": 3945.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "宅男病毒B",
+          "background": {
+            "left": 126.5,
+            "top": 3919.046875,
+            "right": 248.53125,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3920.046875,
+            "right": 247.53125,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 190.5,
+            "top": 3931.546875,
+            "bottom": 3943.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 57.03125,
+            "top": 11.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 248.53125,
+            "top": 3919.046875,
+            "right": 350.03125,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3920.046875,
+            "right": 349.03125,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 286.84375,
+            "top": 3933.546875,
+            "bottom": 3945.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 350.03125,
+            "top": 3919.046875,
+            "right": 447.34375,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3920.046875,
+            "right": 446.34375,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 418.03125,
+            "top": 3932.546875,
+            "bottom": 3943.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.3125,
+            "top": 12.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 447.34375,
+            "top": 3919.046875,
+            "right": 529.296875,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3920.046875,
+            "right": 528.296875,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 462.34375,
+            "top": 3933.546875,
+            "bottom": 3942.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 529.296875,
+            "top": 3919.046875,
+            "right": 611.25,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3920.046875,
+            "right": 610.25,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 544.296875,
+            "top": 3933.546875,
+            "bottom": 3942.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 611.25,
+            "top": 3919.046875,
+            "right": 693.203125,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3920.046875,
+            "right": 692.203125,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 626.25,
+            "top": 3933.546875,
+            "bottom": 3942.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 693.203125,
+            "top": 3919.046875,
+            "right": 775.15625,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3920.046875,
+            "right": 774.15625,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 708.203125,
+            "top": 3933.546875,
+            "bottom": 3943.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 775.15625,
+            "top": 3919.046875,
+            "right": 857.109375,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3920.046875,
+            "right": 856.109375,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 790.15625,
+            "top": 3933.546875,
+            "bottom": 3943.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 857.109375,
+            "top": 3919.046875,
+            "right": 939.0625,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3920.046875,
+            "right": 938.0625,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 872.109375,
+            "top": 3933.546875,
+            "bottom": 3943.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 939.0625,
+            "top": 3919.046875,
+            "right": 1021.015625,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3920.046875,
+            "right": 1020.015625,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 954.0625,
+            "top": 3933.546875,
+            "bottom": 3943.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1021.015625,
+            "top": 3919.046875,
+            "right": 1102.96875,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3920.046875,
+            "right": 1101.96875,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1036.015625,
+            "top": 3933.546875,
+            "bottom": 3943.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1102.96875,
+            "top": 3919.046875,
+            "right": 1185,
+            "bottom": 3955.046875
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3920.046875,
+            "right": 1184,
+            "bottom": 3954.046875
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1117.96875,
+            "top": 3933.546875,
+            "bottom": 3943.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 66.03125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,342",
+          "background": {
+            "left": 25,
+            "top": 3955.046875,
+            "right": 126.5,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 26,
+            "top": 3956.046875,
+            "right": 125.5,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 33,
+            "right": 63.3125,
+            "top": 3969.546875,
+            "bottom": 3981.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "宅男病毒D",
+          "background": {
+            "left": 126.5,
+            "top": 3955.046875,
+            "right": 248.53125,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3956.046875,
+            "right": 247.53125,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 190.5,
+            "top": 3967.546875,
+            "bottom": 3979.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 57.03125,
+            "top": 11.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 248.53125,
+            "top": 3955.046875,
+            "right": 350.03125,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3956.046875,
+            "right": 349.03125,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 286.84375,
+            "top": 3969.546875,
+            "bottom": 3981.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 350.03125,
+            "top": 3955.046875,
+            "right": 447.34375,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3956.046875,
+            "right": 446.34375,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 418.03125,
+            "top": 3968.546875,
+            "bottom": 3979.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.3125,
+            "top": 12.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 447.34375,
+            "top": 3955.046875,
+            "right": 529.296875,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3956.046875,
+            "right": 528.296875,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 462.34375,
+            "top": 3969.546875,
+            "bottom": 3978.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 529.296875,
+            "top": 3955.046875,
+            "right": 611.25,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3956.046875,
+            "right": 610.25,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 544.296875,
+            "top": 3969.546875,
+            "bottom": 3978.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 611.25,
+            "top": 3955.046875,
+            "right": 693.203125,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3956.046875,
+            "right": 692.203125,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 626.25,
+            "top": 3969.546875,
+            "bottom": 3978.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 693.203125,
+            "top": 3955.046875,
+            "right": 775.15625,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3956.046875,
+            "right": 774.15625,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 708.203125,
+            "top": 3969.546875,
+            "bottom": 3979.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 775.15625,
+            "top": 3955.046875,
+            "right": 857.109375,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3956.046875,
+            "right": 856.109375,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 790.15625,
+            "top": 3969.546875,
+            "bottom": 3979.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 857.109375,
+            "top": 3955.046875,
+            "right": 939.0625,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3956.046875,
+            "right": 938.0625,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 872.109375,
+            "top": 3969.546875,
+            "bottom": 3979.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 939.0625,
+            "top": 3955.046875,
+            "right": 1021.015625,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3956.046875,
+            "right": 1020.015625,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 954.0625,
+            "top": 3969.546875,
+            "bottom": 3979.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1021.015625,
+            "top": 3955.046875,
+            "right": 1102.96875,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3956.046875,
+            "right": 1101.96875,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1036.015625,
+            "top": 3969.546875,
+            "bottom": 3979.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 1102.96875,
+            "top": 3955.046875,
+            "right": 1185,
+            "bottom": 3991.046875
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3956.046875,
+            "right": 1184,
+            "bottom": 3990.046875
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1117.96875,
+            "top": 3969.546875,
+            "bottom": 3979.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 66.03125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,346",
+          "background": {
+            "left": 25,
+            "top": 3991.046875,
+            "right": 126.5,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 26,
+            "top": 3992.046875,
+            "right": 125.5,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 33,
+            "right": 63.3125,
+            "top": 4005.546875,
+            "bottom": 4017.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "美女隐身病毒A",
+          "background": {
+            "left": 126.5,
+            "top": 3991.046875,
+            "right": 248.53125,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 127.5,
+            "top": 3992.046875,
+            "right": 247.53125,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 134.5,
+            "right": 214.5,
+            "top": 4003.546875,
+            "bottom": 4015.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 33.03125,
+            "top": 11.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1,326",
+          "background": {
+            "left": 248.53125,
+            "top": 3991.046875,
+            "right": 350.03125,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 249.53125,
+            "top": 3992.046875,
+            "right": 349.03125,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 256.53125,
+            "right": 286.84375,
+            "top": 4005.546875,
+            "bottom": 4017.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 62.1875,
+            "top": 13.5,
+            "bottom": 8.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "不正常药剂",
+          "background": {
+            "left": 350.03125,
+            "top": 3991.046875,
+            "right": 447.34375,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 351.03125,
+            "top": 3992.046875,
+            "right": 446.34375,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 358.03125,
+            "right": 418.03125,
+            "top": 4004.546875,
+            "bottom": 4015.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 28.3125,
+            "top": 12.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 447.34375,
+            "top": 3991.046875,
+            "right": 529.296875,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 448.34375,
+            "top": 3992.046875,
+            "right": 528.296875,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 455.34375,
+            "right": 462.34375,
+            "top": 4005.546875,
+            "bottom": 4015.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 529.296875,
+            "top": 3991.046875,
+            "right": 611.25,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 530.296875,
+            "top": 3992.046875,
+            "right": 610.25,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 537.296875,
+            "right": 544.296875,
+            "top": 4005.546875,
+            "bottom": 4015.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 611.25,
+            "top": 3991.046875,
+            "right": 693.203125,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 612.25,
+            "top": 3992.046875,
+            "right": 692.203125,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 619.25,
+            "right": 626.25,
+            "top": 4005.546875,
+            "bottom": 4015.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "0",
+          "background": {
+            "left": 693.203125,
+            "top": 3991.046875,
+            "right": 775.15625,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 694.203125,
+            "top": 3992.046875,
+            "right": 774.15625,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 701.203125,
+            "right": 708.203125,
+            "top": 4005.546875,
+            "bottom": 4015.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 10.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 775.15625,
+            "top": 3991.046875,
+            "right": 857.109375,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 776.15625,
+            "top": 3992.046875,
+            "right": 856.109375,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 783.15625,
+            "right": 790.15625,
+            "top": 4005.546875,
+            "bottom": 4014.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 857.109375,
+            "top": 3991.046875,
+            "right": 939.0625,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 858.109375,
+            "top": 3992.046875,
+            "right": 938.0625,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 865.109375,
+            "right": 872.109375,
+            "top": 4005.546875,
+            "bottom": 4014.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 939.0625,
+            "top": 3991.046875,
+            "right": 1021.015625,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 940.0625,
+            "top": 3992.046875,
+            "right": 1020.015625,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 947.0625,
+            "right": 954.0625,
+            "top": 4005.546875,
+            "bottom": 4014.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 1021.015625,
+            "top": 3991.046875,
+            "right": 1102.96875,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 1022.015625,
+            "top": 3992.046875,
+            "right": 1101.96875,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 1029.015625,
+            "right": 1036.015625,
+            "top": 4005.546875,
+            "bottom": 4014.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 65.953125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        },
+        {
+          "text": "1",
+          "background": {
+            "left": 1102.96875,
+            "top": 3991.046875,
+            "right": 1185,
+            "bottom": 4027.046875
+          },
+          "inner": {
+            "left": 1103.96875,
+            "top": 3992.046875,
+            "right": 1184,
+            "bottom": 4026.046875
+          },
+          "glyph": {
+            "left": 1110.96875,
+            "right": 1117.96875,
+            "top": 4005.546875,
+            "bottom": 4014.546875
+          },
+          "clearance": {
+            "left": 7,
+            "right": 66.03125,
+            "top": 13.5,
+            "bottom": 11.5
+          },
+          "alignment": "left",
+          "centerErrorApplicable": false,
+          "hitRegion": null
+        }
+      ],
+      "minimumClearance": 7,
+      "canvasPixels": [
+        {
+          "id": "toiletDailyChart",
+          "coloredPixels": 6300
+        },
+        {
+          "id": "toiletAgingChart",
+          "coloredPixels": 3620
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "applicationCommit": "153a94f5937881e651be1b6899fa3a5151f61fe1",
+  "featureCommit": "5615134e47b4b0684b57fd3993441f8cf55f0025",
+  "image": "hospital-ops-dashboard:153a94f-toilet-barter-20261017",
+  "imageId": "sha256:e8adf576a80056767a6522098f5b1ffde26020f1c547b8534dc3b9ecb50e19ba",
+  "target": "https://ccnode.briconbric.com/rhdashboard/",
+  "releaseOrder": [
+    "statistics-api",
+    "ccnode"
+  ],
+  "build": {
+    "location": "statistics node",
+    "reason": "Local Docker Desktop WSL data disk detection failed",
+    "source": "git archive of applicationCommit; only application and test/release source; no env, data or credentials",
+    "memoryLimit": "512m",
+    "containerTests": {
+      "total": 92,
+      "passed": 85,
+      "skipped": 7
+    },
+    "initialContainerTestFailure": "5 file-contract tests lacked README and scripts in read-only mount; same-commit test context restored; subsequent 92-test run passed with 7 explicit database skips"
+  },
+  "runtime": {
+    "statistics": {
+      "status": "running",
+      "health": "healthy",
+      "startedAt": "2026-10-16T17:42:22.255134327Z"
+    },
+    "ccnode": {
+      "status": "running",
+      "healthEndpoint": "200 ok",
+      "startedAt": "2026-10-16T17:46:57.446383397Z"
+    },
+    "tunnel": {
+      "status": "running",
+      "health": "healthy",
+      "startedAt": "2026-10-16T17:46:31.03485066Z"
+    },
+    "allImageIdsEqual": true,
+    "envAndTunnelCredentialBytesUnchanged": true
+  },
+  "hashes": {
+    "archiveAndBothContainers": {
+      "app/app.py": "2e36190434400e65ae5ecee910599cc7edf6d1bf96b112ac0d541595216b7a33",
+      "app/templates/dashboard.html": "9e46da6a5acd155c7664647a007770d83b66b164357a79347939f9a4b529c9a0"
+    },
+    "normalizedGitBlob": {
+      "app/app.py": "624b51615d658dcb5ef3e913943e9869b47564781bbb7d389b0d6d85da7d8e44",
+      "app/templates/dashboard.html": "e5b697180be2dfd001a7805c0ad97f348c2e33e2603c32a9e5dc7891e615f00e"
+    },
+    "note": "git archive on Windows emits CRLF; normalize CRLF to LF when comparing to Git blobs. Raw archive hashes match both running containers."
+  },
+  "rollback": {
+    "statistics": {
+      "tag": "rhospital-dashboard-rollback:toilet-statistics-20261017",
+      "imageId": "sha256:5878b382f7639a8cfbdb705651e8efadb05699944025090b31d07ab5f2ea4451"
+    },
+    "ccnode": {
+      "tag": "rhospital-dashboard-rollback:toilet-ccnode-20261017",
+      "imageId": "sha256:87fe306b238c27dc444b267406553a051d01134d186694bf1914f2e2a6822330"
+    }
+  },
+  "authentication": {
+    "anonymousBrowser": {
+      "loginPath": "/rhdashboard/auth/login",
+      "apiStatus": 401
+    },
+    "statisticsWithoutToken": 401,
+    "authorizedReadOnlySession": "server-signed session for an existing allowed identity, held in memory only; no auth configuration changes",
+    "limitations": "Fresh interactive Firebase sign-in not repeated"
+  },
+  "api": {
+    "checkedAt": "2026-10-16T17:50:05.471Z",
+    "status": 200,
+    "sourceError": null,
+    "sourceHealth": {
+      "in_recovery": true,
+      "receive_delay_seconds": 0.17,
+      "receiver_status": "streaming",
+      "replay_delay_seconds": 0.175,
+      "replay_paused": false,
+      "status": "ok",
+      "transaction_read_only": true,
+      "wal_lag_bytes": 0
+    },
+    "summary": {
+      "active_barter_listing_count": 3,
+      "active_barter_quantity": 12,
+      "active_exchange_quantity": 7,
+      "barter_buyer_count": 1,
+      "barter_purchase_count": 1,
+      "bartered_quantity": 1,
+      "paid_exchange_quantity": 1
+    },
+    "barterSummary": [
+      {
+        "active_exchange_quantity": 5,
+        "active_listing_count": 1,
+        "active_quantity": 10,
+        "buyer_count": 0,
+        "exchange_item_id": 1327,
+        "exchange_item_name": "聪明胶囊",
+        "item_id": 1326,
+        "item_name": "不正常药剂",
+        "paid_exchange_quantity": 0,
+        "purchase_count": 0,
+        "purchased_quantity": 0,
+        "seller_count": 0,
+        "stale_listing_count": 0
+      },
+      {
+        "active_exchange_quantity": 1,
+        "active_listing_count": 1,
+        "active_quantity": 1,
+        "buyer_count": 0,
+        "exchange_item_id": 1326,
+        "exchange_item_name": "不正常药剂",
+        "item_id": 1340,
+        "item_name": "宅男病毒B",
+        "paid_exchange_quantity": 0,
+        "purchase_count": 0,
+        "purchased_quantity": 0,
+        "seller_count": 0,
+        "stale_listing_count": 0
+      },
+      {
+        "active_exchange_quantity": 1,
+        "active_listing_count": 1,
+        "active_quantity": 1,
+        "buyer_count": 0,
+        "exchange_item_id": 1326,
+        "exchange_item_name": "不正常药剂",
+        "item_id": 1342,
+        "item_name": "宅男病毒D",
+        "paid_exchange_quantity": 0,
+        "purchase_count": 0,
+        "purchased_quantity": 0,
+        "seller_count": 0,
+        "stale_listing_count": 0
+      },
+      {
+        "active_exchange_quantity": 0,
+        "active_listing_count": 0,
+        "active_quantity": 0,
+        "buyer_count": 1,
+        "exchange_item_id": 1326,
+        "exchange_item_name": "不正常药剂",
+        "item_id": 1346,
+        "item_name": "美女隐身病毒A",
+        "paid_exchange_quantity": 1,
+        "purchase_count": 1,
+        "purchased_quantity": 1,
+        "seller_count": 1,
+        "stale_listing_count": 0
+      }
+    ]
+  },
+  "browser": {
+    "browser": "Google Chrome via Playwright",
+    "deviceScaleFactor": 1,
+    "syntheticData": false,
+    "interception": false,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 320,
+        "height": 740
+      }
+    ],
+    "function": {
+      "realApi": true,
+      "refresh": true,
+      "barterRows": 4,
+      "returnToTab": true,
+      "darkTheme": true,
+      "realDownrankedPaymentRows": 2,
+      "paymentMethodAndQuantity": true
+    },
+    "consoleErrors": [],
+    "failedNetworkRequests": [],
+    "geometry": {
+      "file": "geometry.json",
+      "pass": true
+    },
+    "visual": {
+      "primaryReview": "PASS",
+      "order": "Full-page screenshot before original-size regions before geometry results",
+      "findings": [],
+      "reviewed": [
+        "1440-overview.png",
+        "1440-viewport.png",
+        "1440-barter.png",
+        "1440-payment-details.png",
+        "390-overview.png",
+        "390-barter-cards.png",
+        "390-barter.png",
+        "390-dark-summary.png",
+        "320-overview.png",
+        "320-summary.png",
+        "320-barter-right.png"
+      ],
+      "notes": [
+        "All changed content is left aligned and noninteractive; optical-center and hit-target constraints are not applicable.",
+        "Mobile barter table horizontal scrolling verified through rightmost columns; full document has no horizontal overflow.",
+        "Real fastest Top20 contains no item-payment row; its item-payment boundary was verified in local fixtures."
+      ]
+    },
+    "externalReview": {
+      "status": "unavailable",
+      "provider": "Sub2API Gemini",
+      "reason": "Model directory loopback connection failed, including one retry; no images sent and no gateway changes"
+    }
+  },
+  "cleanup": {
+    "localReleaseArchives": "removed after path verification",
+    "priorImplementationTempDirectory": "retained because earlier recursive deletion was rejected by tool policy; no bypass attempted",
+    "remoteBuildAndTransferArchives": "removed after release-path verification; ccnode compose and activation script retained as release artifacts; rollback images preserved"
+  },
+  "result": {
+    "productionFeature": "PASS",
+    "runtimeVersion": "PASS",
+    "authenticationBoundary": "PASS",
+    "browserFunction": "PASS",
+    "geometry": "PASS",
+    "primaryVisual": "PASS",
+    "externalVisual": "UNAVAILABLE",
+    "priorTemporaryCleanup": "INCOMPLETE"
+  }
+}
