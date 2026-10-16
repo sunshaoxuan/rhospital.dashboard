@@ -197,6 +197,7 @@
         .clinic-metric.is-warning .clinic-metric-value { color: var(--yellow); }
         .clinic-empty { color: var(--muted); font-size: 13px; padding: 10px 0; }
         .clinic-summary-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+        #toiletBarterListings, #toiletBarterPurchases { overflow-wrap: anywhere; }
         .mini-value { font-size: 13px; color: var(--muted); line-height: 1.6; }
         .purchase-grid { display: grid; grid-template-columns: 0.9fr 1.4fr; gap: 16px; align-items: start; }
         .purchase-grid > div { min-width: 0; }
@@ -623,6 +624,8 @@
         <section class="cards clinic-summary-grid">
             <div class="card"><div class="label">当前可售挂单</div><div class="value" id="toiletActiveListings">-</div><div class="hint" id="toiletActiveListingsHint">活跃池子</div></div>
             <div class="card"><div class="label">当前可售道具数</div><div class="value" id="toiletActiveQuantity">-</div><div class="hint" id="toiletActiveQuantityHint">金钱类内容单独列示</div></div>
+            <div class="card"><div class="label">道具换物挂单</div><div class="value" id="toiletBarterListings">-</div><div class="hint" id="toiletBarterListingsHint">当前活跃换物</div></div>
+            <div class="card"><div class="label">近14日换物成交</div><div class="value" id="toiletBarterPurchases">-</div><div class="hint" id="toiletBarterPurchasesHint">实际道具交换</div></div>
             <div class="card"><div class="label">近14日成交</div><div class="value" id="toiletPurchaseCount">-</div><div class="hint" id="toiletPurchaseHint">成交次数和数量</div></div>
             <div class="card"><div class="label">参与购买医院</div><div class="value" id="toiletBuyerCount">-</div><div class="hint" id="toiletBuyerHint">近14日买家</div></div>
             <div class="card"><div class="label">参与销售医院</div><div class="value" id="toiletSellerCount">-</div><div class="hint" id="toiletSellerHint">活跃卖家和成交卖家</div></div>
@@ -640,9 +643,14 @@
                 <div class="table-scroll clinic-table wide-clinic-table"><table><thead><tr><th>道具 ID</th><th>商品</th><th>类型</th><th>可售挂单</th><th>可售数量</th><th>活跃卖家</th><th>滞销挂单</th><th>滞销数量</th><th>成交次数</th><th>成交数量</th><th>买家</th><th>成交卖家</th><th>金币成交额</th><th>元宝成交额</th><th>捡取次数</th><th>捡取数量</th><th>捡取医院</th></tr></thead><tbody id="toiletItemRows"></tbody></table></div>
             </div>
             <div class="panel wide">
+                <h2>道具换物统计 Top 30</h2>
+                <div class="table-scroll clinic-table wide-clinic-table"><table><thead><tr><th>卖出道具 ID</th><th>卖出道具</th><th>支付道具 ID</th><th>支付道具</th><th>可售挂单</th><th>可售件数</th><th>求换件数</th><th>滞销挂单</th><th>成交次数</th><th>成交件数</th><th>支付件数</th><th>买家医院</th><th>成交卖家</th></tr></thead><tbody id="toiletBarterRows"></tbody></table></div>
+                <div class="note">按卖出道具与支付道具组合汇总，优先展示当前挂单较多的组合。挂单取当前活跃池，成交取近14日；求换件数为当前整单所需支付数量，支付件数为实际成交数量。换物计入总成交次数，金币和元宝成交额分别统计货币支付。</div>
+            </div>
+            <div class="panel wide">
                 <h2>当前降权挂单明细</h2>
                 <div class="table-scroll clinic-table wide-clinic-table bounded-table"><table><thead><tr><th>挂单 ID</th><th>道具 ID</th><th>商品</th><th>类型</th><th>数量</th><th>总售价</th><th>计价</th><th>单价／兑换比例</th><th>卖家医院 ID</th><th>医院名</th><th>院长</th><th>最低状态</th><th>首次归零时间</th><th>上架时间</th></tr></thead><tbody id="toiletDownrankedListingRows"></tbody></table></div>
-                <div class="note">总售价为整条挂单价格；道具单价按总售价除以数量计算，金钱换元宝时显示每元宝可换金钱。每条当前活跃挂单只展示已存在记录中的最低状态，医院信息取物品所属的卖家医院。页面不展示造成降权或归零的查看医院；生产记录没有独立的归零原因字段，因此省略原因列。</div>
+                <div class="note">总售价为整条挂单价格；道具单价按总售价除以数量计算，换物显示支付道具及每件商品所需件数，金钱换元宝时显示每元宝可换金钱。每条当前活跃挂单只展示已存在记录中的最低状态，医院信息取物品所属的卖家医院。页面不展示造成降权或归零的查看医院；生产记录没有独立的归零原因字段，因此省略原因列。</div>
             </div>
             <div class="panel wide">
                 <h2>扔到大街的物品统计 Top 50</h2>
@@ -656,7 +664,7 @@
             </div>
             <div class="panel wide">
                 <h2>最快消耗 Top 20</h2>
-                <div class="table-scroll clinic-table wide-clinic-table"><table><thead><tr><th>来源 ID</th><th>去向</th><th>商品</th><th>数量</th><th>货币</th><th>价格</th><th>来源医院</th><th>获得医院</th><th>耗时秒</th><th>进入渠道时间</th><th>成交/捡取时间</th></tr></thead><tbody id="toiletFastestRows"></tbody></table></div>
+                <div class="table-scroll clinic-table wide-clinic-table"><table><thead><tr><th>来源 ID</th><th>去向</th><th>商品</th><th>数量</th><th>支付方式</th><th>支付数量／金额</th><th>来源医院</th><th>获得医院</th><th>耗时秒</th><th>进入渠道时间</th><th>成交/捡取时间</th></tr></thead><tbody id="toiletFastestRows"></tbody></table></div>
                 <div class="note">成交耗时从挂单创建算到 PURCHASE 交易；大街捡取耗时从入街记录创建算到成功 STREET_PICKUP。时间显示到秒。</div>
             </div>
             <div class="panel wide">
@@ -959,6 +967,7 @@
         const data = await fetchJson('api/toilet-market-stats');
         pageData.toiletMarket = data;
         if (currentPage === 'toiletMarket') renderToiletMarketStats(data);
+        if (data.sourceError) throw new Error(data.sourceError);
     }
 
     async function loadBacteriaLabStats() {
@@ -1275,6 +1284,7 @@
             downrankedListings: data.downrankedListings || [],
             streetThrownItems: data.streetThrownItems || [],
             beggarPickedItems: data.beggarPickedItems || [],
+            barterSummary: data.barterSummary || [],
         });
         if (renderState.toiletMarketSignature === signature) return;
         renderState.toiletMarketSignature = signature;
@@ -1288,6 +1298,10 @@
         setText('toiletActiveListings', formatNumber(s.active_listing_count));
         setText('toiletActiveListingsHint', `玩家卖家 ${formatNumber(s.active_seller_count)}，系统注入 ${formatNumber(s.admin_active_listing_count)} 单`);
         setText('toiletActiveQuantity', formatNumber(s.active_item_quantity));
+        setText('toiletBarterListings', formatNumber(s.active_barter_listing_count));
+        setText('toiletBarterListingsHint', `卖出 ${formatNumber(s.active_barter_quantity)} 件，求换 ${formatNumber(s.active_exchange_quantity)} 件`);
+        setText('toiletBarterPurchases', formatNumber(s.barter_purchase_count));
+        setText('toiletBarterPurchasesHint', `成交 ${formatNumber(s.bartered_quantity)} 件，支付 ${formatNumber(s.paid_exchange_quantity)} 件，买家 ${formatNumber(s.barter_buyer_count)} 家`);
         setText('toiletActiveQuantityHint', `金钱类内容 ${formatNumber(s.active_money_quantity)}，系统注入总量 ${formatNumber(s.admin_active_quantity)}`);
         setText('toiletPurchaseCount', formatNumber(s.purchase_count));
         setText('toiletPurchaseHint', `道具 ${formatNumber(s.purchased_item_quantity)}，金钱内容 ${formatNumber(s.purchased_money_quantity)}`);
@@ -1307,6 +1321,12 @@
 
         renderToiletDailyChart(data.dailyTrend || []);
         renderToiletAgingChart(data.agingBuckets || []);
+        renderSimpleRows('toiletBarterRows', data.barterSummary || [], [
+            'item_id', 'item_name', 'exchange_item_id', 'exchange_item_name',
+            'active_listing_count', 'active_quantity', 'active_exchange_quantity',
+            'stale_listing_count', 'purchase_count', 'purchased_quantity',
+            'paid_exchange_quantity', 'buyer_count', 'seller_count'
+        ]);
         renderSimpleRows('toiletItemRows', data.itemSummary || [], [
             'item_id', 'item_name', 'content_type', 'active_listing_count', 'active_quantity',
             'active_seller_count', 'stale_listing_count', 'stale_quantity', 'purchase_count',
@@ -1322,7 +1342,8 @@
             'source_id', 'consume_type', 'item_name', 'quantity', 'currency_type', 'price',
             'source_hospital_id', 'target_hospital_id', 'consume_seconds', 'started_at', 'consumed_at'
         ], {
-            currency_type: value => toiletCurrencyLabel(value),
+            currency_type: (value, row) => toiletPaymentLabel(row),
+            price: (value, row) => formatToiletPrice(value, row),
             consume_seconds: value => formatMoney(value),
         });
         renderSimpleRows('toiletSellerRows', data.sellerLeaderboard || [], [
@@ -1338,8 +1359,8 @@
             'lowest_status', 'first_zero_rated_at', 'listed_at'
         ], {
             content_type: value => toiletContentTypeLabel(value),
-            price: value => formatNumber(value),
-            currency_type: value => toiletCurrencyLabel(value),
+            price: (value, row) => formatToiletPrice(value, row),
+            currency_type: (value, row) => toiletPaymentLabel(row),
             unit_price: (value, row) => formatToiletUnitPrice(value, row),
             lowest_status: value => value === 'ZERO'
                 ? '<span class="pill red">归零</span>'
@@ -1356,6 +1377,10 @@
             'item_id', 'item_name', 'content_type', 'pickup_count', 'pickup_quantity',
             'picker_hospital_count', 'source_hospital_count', 'latest_picked_at'
         ], {content_type: value => toiletContentTypeLabel(value)});
+        if (data.sourceError) {
+            document.querySelectorAll('#toiletMarketPage .card .value').forEach(node => { node.textContent = '-'; });
+            document.querySelectorAll('#toiletMarketPage .card .hint').forEach(node => { node.textContent = '数据源暂不可用'; });
+        }
     }
 
     function renderToiletDailyChart(rows) {
@@ -1423,7 +1448,26 @@
         return value === 'INGOT' ? '元宝' : value === 'MONEY' ? '金钱' : '-';
     }
 
+    function toiletPaymentLabel(row) {
+        if (row.exchange_item_id != null) {
+            return '道具：' + escapeHtml(row.exchange_item_name || ('道具 ' + row.exchange_item_id))
+                + '（ID ' + escapeHtml(row.exchange_item_id) + '）';
+        }
+        return toiletCurrencyLabel(row.currency_type);
+    }
+
+    function formatToiletPrice(value, row) {
+        if (row.exchange_item_id != null) return formatNumber(row.exchange_quantity) + ' 件';
+        return row.consume_type === '大街捡取' ? '-' : formatNumber(value);
+    }
+
     function formatToiletUnitPrice(value, row) {
+        if (row.exchange_item_id != null) {
+            const quantity = Number(row.quantity);
+            if (!(quantity > 0)) return '-';
+            const ratio = (Number(row.exchange_quantity) / quantity).toLocaleString('zh-CN', {maximumFractionDigits: 6});
+            return ratio + ' 件支付道具／件商品';
+        }
         if (row.content_type === 'MONEY' && row.currency_type === 'INGOT' && Number(row.money_per_ingot || 0) > 0) {
             const ratio = Number(row.money_per_ingot).toLocaleString('zh-CN', {maximumFractionDigits: 2});
             return `1 元宝 = ${ratio} 金钱`;

@@ -2819,6 +2819,9 @@ def load_toilet_market_stats_from_prod():
                 (select coalesce(sum(coalesce(quantity, 1)), 0) from active_listings) as active_quantity,
                 (select coalesce(sum(coalesce(quantity, 1)), 0) from active_listings where content_type = 'ITEM') as active_item_quantity,
                 (select coalesce(sum(coalesce(quantity, 1)), 0) from active_listings where content_type = 'MONEY') as active_money_quantity,
+                (select count(*) from active_listings where exchange_item_id is not null) as active_barter_listing_count,
+                (select coalesce(sum(quantity), 0) from active_listings where exchange_item_id is not null) as active_barter_quantity,
+                (select coalesce(sum(exchange_quantity), 0) from active_listings where exchange_item_id is not null) as active_exchange_quantity,
                 (select count(distinct seller_hospital_id) from active_listings where {player_listing_filter}) as active_seller_count,
                 (select count(*) from active_listings where {admin_listing_filter}) as admin_active_listing_count,
                 (select coalesce(sum(coalesce(quantity, 1)), 0) from active_listings where {admin_listing_filter}) as admin_active_quantity,
@@ -2831,6 +2834,10 @@ def load_toilet_market_stats_from_prod():
                 (select coalesce(sum(coalesce(quantity, 1)), 0) from purchase_tx where content_type = 'ITEM') as purchased_item_quantity,
                 (select coalesce(sum(coalesce(quantity, 1)), 0) from purchase_tx where content_type = 'MONEY') as purchased_money_quantity,
                 (select count(distinct actor_hospital_id) from purchase_tx) as buyer_count,
+                (select count(*) from purchase_tx where exchange_item_id is not null) as barter_purchase_count,
+                (select coalesce(sum(quantity), 0) from purchase_tx where exchange_item_id is not null) as bartered_quantity,
+                (select coalesce(sum(exchange_quantity), 0) from purchase_tx where exchange_item_id is not null) as paid_exchange_quantity,
+                (select count(distinct actor_hospital_id) from purchase_tx where exchange_item_id is not null) as barter_buyer_count,
                 (select count(distinct seller_hospital_id)
                  from t_toilet_market_listing l
                  join purchase_tx t on t.listing_id = l.id
@@ -2865,6 +2872,50 @@ def load_toilet_market_stats_from_prod():
         )
         summary["stale_rate"] = percent(summary.get("stale_listing_count", 0), summary.get("active_listing_count", 0))
         summary["pickup_to_purchase_rate"] = percent(summary.get("street_pickup_count", 0), summary.get("purchase_count", 0))
+
+        barter_summary = query_list(
+            conn,
+            f"""
+            with exchange_flows as (
+                select item_id, item_name, exchange_item_id, quantity, exchange_quantity,
+                       seller_hospital_id, null::bigint as buyer_hospital_id,
+                       true as active,
+                       create_time < now() - %s::interval as stale,
+                       false as purchased,
+                       {player_listing_filter} as player_seller
+                from t_toilet_market_listing
+                where status = 'ACTIVE' and exchange_item_id is not null
+                union all
+                select t.item_id, l.item_name, t.exchange_item_id, t.quantity, t.exchange_quantity,
+                       l.seller_hospital_id, t.actor_hospital_id,
+                       false, false, true, {player_join_filter}
+                from t_toilet_market_transaction t
+                left join t_toilet_market_listing l on l.id = t.listing_id
+                where t.transaction_type = 'PURCHASE'
+                  and t.exchange_item_id is not null
+                  and t.create_time >= now() - interval '14 days'
+            )
+            select f.item_id,
+                   coalesce(max(f.item_name), concat('道具 ', f.item_id)) as item_name,
+                   f.exchange_item_id,
+                   coalesce(d.item_name, concat('道具 ', f.exchange_item_id)) as exchange_item_name,
+                   count(*) filter (where active) as active_listing_count,
+                   coalesce(sum(quantity) filter (where active), 0) as active_quantity,
+                   coalesce(sum(exchange_quantity) filter (where active), 0) as active_exchange_quantity,
+                   count(*) filter (where stale) as stale_listing_count,
+                   count(*) filter (where purchased) as purchase_count,
+                   coalesce(sum(quantity) filter (where purchased), 0) as purchased_quantity,
+                   coalesce(sum(exchange_quantity) filter (where purchased), 0) as paid_exchange_quantity,
+                   count(distinct buyer_hospital_id) filter (where purchased) as buyer_count,
+                   count(distinct seller_hospital_id) filter (where purchased and player_seller) as seller_count
+            from exchange_flows f
+            left join t_item_definition d on d.item_id = f.exchange_item_id
+            group by f.item_id, f.exchange_item_id, d.item_name
+            order by active_listing_count desc, purchase_count desc, f.item_id, f.exchange_item_id
+            limit 30
+            """,
+            (stale_interval,),
+        )
 
         daily_trend = query_list(
             conn,
@@ -2944,8 +2995,8 @@ def load_toilet_market_stats_from_prod():
                        coalesce(sum(coalesce(t.quantity, 1)), 0) as purchased_quantity,
                        count(distinct t.actor_hospital_id) as buyer_count,
                        count(distinct l.seller_hospital_id) filter (where {player_join_filter}) as seller_count,
-                       coalesce(sum(coalesce(t.price, 0)) filter (where t.currency_type = 'MONEY'), 0) as money_amount,
-                       coalesce(sum(coalesce(t.price, 0)) filter (where t.currency_type = 'INGOT'), 0) as ingot_amount
+                       coalesce(sum(coalesce(t.price, 0)) filter (where t.exchange_item_id is null and t.currency_type = 'MONEY'), 0) as money_amount,
+                       coalesce(sum(coalesce(t.price, 0)) filter (where t.exchange_item_id is null and t.currency_type = 'INGOT'), 0) as ingot_amount
                 from t_toilet_market_transaction t
                 left join t_toilet_market_listing l on l.id = t.listing_id
                 where t.transaction_type = 'PURCHASE'
@@ -3021,6 +3072,8 @@ def load_toilet_market_stats_from_prod():
                        coalesce(l.quantity, 1) as quantity,
                        coalesce(l.currency_type::text, '') as currency_type,
                        coalesce(l.price, 0) as price,
+                       l.exchange_item_id,
+                       l.exchange_quantity,
                        l.seller_hospital_id as source_hospital_id,
                        l.buyer_hospital_id as target_hospital_id,
                        extract(epoch from (f.sold_at - l.create_time)) as consume_seconds,
@@ -3035,6 +3088,8 @@ def load_toilet_market_stats_from_prod():
                        coalesce(s.quantity, 1) as quantity,
                        '' as currency_type,
                        0::bigint as price,
+                       null::bigint as exchange_item_id,
+                       null::integer as exchange_quantity,
                        s.source_hospital_id,
                        t.actor_hospital_id as target_hospital_id,
                        extract(epoch from (t.create_time - s.create_time)) as consume_seconds,
@@ -3050,16 +3105,20 @@ def load_toilet_market_stats_from_prod():
             )
             select source_id,
                    consume_type,
-                   item_name,
+                   c.item_name,
                    quantity,
                    currency_type,
                    price,
+                   c.exchange_item_id,
+                   c.exchange_quantity,
+                   coalesce(d.item_name, concat('道具 ', c.exchange_item_id)) as exchange_item_name,
                    source_hospital_id,
                    target_hospital_id,
                    round(greatest(consume_seconds, 0)::numeric, 2) as consume_seconds,
                    to_char(started_at at time zone 'UTC' at time zone %s, 'YYYY-MM-DD HH24:MI:SS') as started_at,
                    to_char(consumed_at at time zone 'UTC' at time zone %s, 'YYYY-MM-DD HH24:MI:SS') as consumed_at
-            from consumed
+            from consumed c
+            left join t_item_definition d on d.item_id = c.exchange_item_id
             order by consume_seconds asc, consumed_at desc
             limit 20
             """,
@@ -3073,8 +3132,8 @@ def load_toilet_market_stats_from_prod():
                    coalesce(max(h.director_name), '') as director_name,
                    count(*) as purchase_count,
                    coalesce(sum(coalesce(t.quantity, 1)), 0) as sold_quantity,
-                   coalesce(sum(coalesce(t.price, 0)) filter (where t.currency_type = 'MONEY'), 0) as money_amount,
-                   coalesce(sum(coalesce(t.price, 0)) filter (where t.currency_type = 'INGOT'), 0) as ingot_amount
+                   coalesce(sum(coalesce(t.price, 0)) filter (where t.exchange_item_id is null and t.currency_type = 'MONEY'), 0) as money_amount,
+                   coalesce(sum(coalesce(t.price, 0)) filter (where t.exchange_item_id is null and t.currency_type = 'INGOT'), 0) as ingot_amount
             from t_toilet_market_transaction t
             join t_toilet_market_listing l on l.id = t.listing_id
             left join t_hospitals h on h.id = l.seller_hospital_id
@@ -3094,8 +3153,8 @@ def load_toilet_market_stats_from_prod():
                    coalesce(max(h.director_name), '') as director_name,
                    count(*) as purchase_count,
                    coalesce(sum(coalesce(t.quantity, 1)), 0) as purchased_quantity,
-                   coalesce(sum(coalesce(t.price, 0)) filter (where t.currency_type = 'MONEY'), 0) as money_amount,
-                   coalesce(sum(coalesce(t.price, 0)) filter (where t.currency_type = 'INGOT'), 0) as ingot_amount
+                   coalesce(sum(coalesce(t.price, 0)) filter (where t.exchange_item_id is null and t.currency_type = 'MONEY'), 0) as money_amount,
+                   coalesce(sum(coalesce(t.price, 0)) filter (where t.exchange_item_id is null and t.currency_type = 'INGOT'), 0) as ingot_amount
             from t_toilet_market_transaction t
             left join t_hospitals h on h.id = t.actor_hospital_id
             where t.transaction_type = 'PURCHASE'
@@ -3158,7 +3217,12 @@ def load_toilet_market_stats_from_prod():
                    coalesce(l.quantity, 1) as quantity,
                    coalesce(l.price, 0) as price,
                    coalesce(l.currency_type::text, 'MONEY') as currency_type,
-                   round(coalesce(l.price, 0)::numeric / nullif(coalesce(l.quantity, 1), 0), 6) as unit_price,
+                   l.exchange_item_id,
+                   l.exchange_quantity,
+                   coalesce(d.item_name, concat('道具 ', l.exchange_item_id)) as exchange_item_name,
+                   case when l.exchange_item_id is null
+                       then round(coalesce(l.price, 0)::numeric / nullif(coalesce(l.quantity, 1), 0), 6)
+                   end as unit_price,
                    case
                        when l.content_type = 'MONEY' and l.currency_type = 'INGOT' and l.price > 0
                            then round(l.quantity::numeric / l.price, 2)
@@ -3177,6 +3241,7 @@ def load_toilet_market_stats_from_prod():
             from listing_levels levels
             join t_toilet_market_listing l on l.id = levels.listing_id and l.status = 'ACTIVE'
             left join t_hospitals h on h.id = l.seller_hospital_id
+            left join t_item_definition d on d.item_id = l.exchange_item_id
             order by (levels.first_zero_rated_at is not null or levels.worst_display_count >= 3) desc,
                      levels.worst_display_count desc,
                      levels.first_zero_rated_at desc nulls last,
@@ -3229,8 +3294,9 @@ def load_toilet_market_stats_from_prod():
     return {
         "generatedAt": now_in_zone().isoformat(),
         "zoneId": ZONE_ID,
-        "note": f"近14日成交与捡取统计；滞销品定义为活跃挂单超过 {TOILET_MARKET_STALE_HOURS} 小时未成交。",
+        "note": f"近14日成交包含道具换物，支付道具按实际件数单列；滞销品定义为活跃挂单超过 {TOILET_MARKET_STALE_HOURS} 小时未成交。",
         "summary": summary,
+        "barterSummary": barter_summary,
         "dailyTrend": daily_trend,
         "itemSummary": item_summary,
         "fastestConsumed": fastest_consumed,
@@ -3250,6 +3316,7 @@ def load_unavailable_toilet_market_stats(error: Exception):
         "sourceError": str(error),
         "note": f"跳蚤市场数据源暂不可用：{error}",
         "summary": {},
+        "barterSummary": [],
         "dailyTrend": [],
         "itemSummary": [],
         "fastestConsumed": [],

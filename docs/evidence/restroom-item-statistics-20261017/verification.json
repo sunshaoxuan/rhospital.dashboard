@@ -1,0 +1,285 @@
+{
+  "date": "2026-10-17",
+  "scope": "Local implementation and read-only statistics verification; production deployment excluded",
+  "data": {
+    "source": "read-only streaming replica snapshot",
+    "snapshotAt": "2026-10-17T02:17:59.294690+09:00",
+    "querySeconds": 0.295,
+    "activeBarterListings": 3,
+    "offeredQuantity": 12,
+    "requestedQuantity": 7,
+    "barterPurchases14d": 1,
+    "paidQuantity14d": 1,
+    "pairs": [
+      {
+        "item_id": 1326,
+        "item_name": "不正常药剂",
+        "exchange_item_id": 1327,
+        "exchange_item_name": "聪明胶囊",
+        "active_listing_count": 1,
+        "active_quantity": 10,
+        "active_exchange_quantity": 5,
+        "stale_listing_count": 0,
+        "purchase_count": 0,
+        "purchased_quantity": 0,
+        "paid_exchange_quantity": 0,
+        "buyer_count": 0,
+        "seller_count": 0
+      },
+      {
+        "item_id": 1340,
+        "item_name": "宅男病毒B",
+        "exchange_item_id": 1326,
+        "exchange_item_name": "不正常药剂",
+        "active_listing_count": 1,
+        "active_quantity": 1,
+        "active_exchange_quantity": 1,
+        "stale_listing_count": 0,
+        "purchase_count": 0,
+        "purchased_quantity": 0,
+        "paid_exchange_quantity": 0,
+        "buyer_count": 0,
+        "seller_count": 0
+      },
+      {
+        "item_id": 1342,
+        "item_name": "宅男病毒D",
+        "exchange_item_id": 1326,
+        "exchange_item_name": "不正常药剂",
+        "active_listing_count": 1,
+        "active_quantity": 1,
+        "active_exchange_quantity": 1,
+        "stale_listing_count": 0,
+        "purchase_count": 0,
+        "purchased_quantity": 0,
+        "paid_exchange_quantity": 0,
+        "buyer_count": 0,
+        "seller_count": 0
+      },
+      {
+        "item_id": 1346,
+        "item_name": "美女隐身病毒A",
+        "exchange_item_id": 1326,
+        "exchange_item_name": "不正常药剂",
+        "active_listing_count": 0,
+        "active_quantity": 0,
+        "active_exchange_quantity": 0,
+        "stale_listing_count": 0,
+        "purchase_count": 1,
+        "purchased_quantity": 1,
+        "paid_exchange_quantity": 1,
+        "buyer_count": 1,
+        "seller_count": 1
+      }
+    ]
+  },
+  "tests": {
+    "local": {
+      "total": 92,
+      "passed": 85,
+      "skipped": 7,
+      "command": "python -m unittest discover -s tests -v"
+    },
+    "readonlyPostgreSql": {
+      "total": 7,
+      "passed": 7,
+      "fixtureMethod": "Parameterized jsonb_to_recordset CTE shadows, fixed clock, transaction_read_only=on; no DDL or business data writes"
+    },
+    "inlineJavaScriptScriptsParsed": 2
+  },
+  "browser": {
+    "engine": "Installed Google Chrome via Playwright",
+    "baseUrl": "http://127.0.0.1:18127/",
+    "otherPages": "Unrelated API calls use local empty preview fixtures",
+    "checks": [
+      {
+        "name": "empty-data",
+        "pass": true
+      },
+      {
+        "name": "source-error-persists",
+        "pass": true
+      },
+      {
+        "name": "recovery-refresh",
+        "pass": true
+      },
+      {
+        "name": "barter-only-payload-change-rerenders",
+        "pass": true
+      },
+      {
+        "name": "barter-fastest-payment",
+        "pass": true
+      },
+      {
+        "name": "cash-ingot-street-payments-preserved",
+        "pass": true
+      },
+      {
+        "name": "unit-exchange-ratio-and-currency-regression",
+        "pass": true
+      },
+      {
+        "name": "payment-name-escaped",
+        "pass": true
+      },
+      {
+        "name": "invalid-quantity-and-missing-name",
+        "pass": true
+      },
+      {
+        "name": "long-names-max-int-counts-1440",
+        "pass": true
+      },
+      {
+        "name": "long-names-max-int-counts-320",
+        "pass": true
+      },
+      {
+        "name": "dark-theme",
+        "pass": true
+      },
+      {
+        "name": "tab-return-cached-barter",
+        "pass": true
+      },
+      {
+        "name": "actual-preview-api",
+        "pass": true
+      },
+      {
+        "name": "charts-render-after-responsive-resize",
+        "pass": true
+      }
+    ],
+    "consoleErrors": [],
+    "networkFailures": [],
+    "chartPixels": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "charts": [
+          {
+            "id": "toiletDailyChart",
+            "width": 761,
+            "height": 260,
+            "coloredPixels": 35342
+          },
+          {
+            "id": "toiletAgingChart",
+            "width": 554,
+            "height": 260,
+            "coloredPixels": 11005
+          }
+        ]
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "charts": [
+          {
+            "id": "toiletDailyChart",
+            "width": 340,
+            "height": 200,
+            "coloredPixels": 10972
+          },
+          {
+            "id": "toiletAgingChart",
+            "width": 340,
+            "height": 200,
+            "coloredPixels": 4607
+          }
+        ]
+      },
+      {
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "charts": [
+          {
+            "id": "toiletDailyChart",
+            "width": 270,
+            "height": 200,
+            "coloredPixels": 6300
+          },
+          {
+            "id": "toiletAgingChart",
+            "width": 270,
+            "height": 200,
+            "coloredPixels": 3637
+          }
+        ]
+      }
+    ]
+  },
+  "geometry": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "summaryAndTableElements": 71,
+      "paymentDetailElements": 994,
+      "minGlyphClearance": 9,
+      "documentOverflow": false,
+      "tableHorizontalScroll": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "summaryAndTableElements": 71,
+      "paymentDetailElements": 994,
+      "minGlyphClearance": 6,
+      "documentOverflow": false,
+      "tableHorizontalScroll": true
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "summaryAndTableElements": 71,
+      "paymentDetailElements": 994,
+      "minGlyphClearance": 6,
+      "documentOverflow": false,
+      "tableHorizontalScroll": true
+    }
+  ],
+  "visual": {
+    "reviewer": "primary agent",
+    "result": "PASS",
+    "observations": [
+      "All changed cards and panel borders/corners complete; left aligned glyphs have consistent padding.",
+      "Desktop table columns and payment ratio readable. Mobile preserves one-column summary and internal horizontal table scrolling.",
+      "Light/dark states and maximum tested 32-bit integer summary values inspected at original size.",
+      "Charts captured after responsive animations settled; pixel content separately checked."
+    ],
+    "evidence": [
+      "1440-overview.png",
+      "1440-viewport.png",
+      "1440-summary.png",
+      "1440-barter.png",
+      "1440-payment-fixture.png",
+      "390-viewport.png",
+      "390-barter.png",
+      "390-dark-summary.png",
+      "320-viewport.png",
+      "320-summary.png",
+      "320-barter.png",
+      "320-long-summary-fixture.png"
+    ],
+    "externalGemini": {
+      "result": "unavailable",
+      "cause": "Configured local Sub2API loopback endpoint refused connection; no listener. Initial request and one retry failed. No model catalogue or image verification could be obtained.",
+      "fallback": "Primary agent visual review per authorized fallback; gateway configuration unchanged."
+    }
+  },
+  "cleanup": {
+    "status": "not_completed",
+    "path": ".release/restroom-item-statistics",
+    "cause": "Tool policy rejected scoped PowerShell Remove-Item request before execution; no bypass attempted.",
+    "git": "ignored task artifacts, excluded from commit"
+  }
+}
