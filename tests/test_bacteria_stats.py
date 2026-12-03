@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import unittest
 from datetime import datetime, timezone
 from unittest.mock import patch
@@ -14,8 +15,8 @@ import app.app as app_module
 class BacteriaStatsTest(unittest.TestCase):
     now = datetime(2026, 10, 2, 9, tzinfo=timezone.utc)
 
-    def build(self, events=(), purchases=(), players=()):
-        return build_bacteria_stats(events, purchases, players, [], self.now, "Asia/Tokyo")
+    def build(self, events=(), purchases=(), players=(), max_open_level=0):
+        return build_bacteria_stats(events, purchases, players, [], self.now, "Asia/Tokyo", max_open_level)
 
     def event(self, id, kind, hospital=1, at="2026-10-01T03:00:00"):
         return {"id": id, "kind": kind, "hospital_id": hospital, "create_time": at}
@@ -115,13 +116,66 @@ class BacteriaStatsTest(unittest.TestCase):
         self.assertEqual(data["hospitalCount"], 61)
         self.assertEqual(data["buyerHospitals"][0]["hospital_id"], 70)
 
+    def test_progress_bands_cover_boundaries_and_levels_above_110(self):
+        levels = [0, 1, 20, 21, 40, 41, 60, 61, 80, 81, 100, 101, 110, 111, 120]
+        players = [{"hospital_id": i, "highest_cleared_level": level,
+                    "last_settled_attempt_id": "played"} for i, level in enumerate(levels)]
+        progress = self.build(players=players, max_open_level=120)["progress"]
+        self.assertEqual([p["band"] for p in progress],
+                         ["尚未通关", "1至20关", "21至40关", "41至60关", "61至80关", "81至100关", "101至120关"])
+        self.assertEqual([p["hospitals"] for p in progress], [1, 2, 2, 2, 2, 2, 4])
+        self.assertEqual(sum(p["hospitals"] for p in progress), len(players))
+
+    def test_progress_includes_open_levels_without_players_reaching_them(self):
+        players = [{"hospital_id": 1, "highest_cleared_level": 35, "active_attempt_id": "played"}]
+        progress = self.build(players=players, max_open_level=110)["progress"]
+        self.assertEqual(progress[-1], {"band": "101至110关", "hospitals": 0})
+        self.assertEqual([p["hospitals"] for p in progress], [0, 0, 1, 0, 0, 0, 0])
+
+    def test_progress_expands_past_configured_open_levels_without_losing_players(self):
+        players = [{"hospital_id": 1, "highest_cleared_level": 175, "active_attempt_id": "played"}]
+        progress = self.build(players=players, max_open_level=110)["progress"]
+        self.assertEqual(progress[-1], {"band": "151至175关", "hospitals": 1})
+        self.assertEqual(sum(p["hospitals"] for p in progress), 1)
+        self.assertLessEqual(len(progress), 9)
+
+    def test_progress_future_ranges_have_no_overlaps_or_gaps(self):
+        for maximum in (1, 8, 9, 50, 110, 120, 160, 161, 500, 1000):
+            with self.subTest(maximum=maximum):
+                players = [{"hospital_id": level, "highest_cleared_level": level,
+                            "active_attempt_id": "played"} for level in range(maximum + 1)]
+                progress = self.build(players=players, max_open_level=maximum)["progress"]
+                self.assertLessEqual(len(progress), 9)
+                self.assertEqual(sum(p["hospitals"] for p in progress), maximum + 1)
+                next_level = 1
+                for row in progress[1:]:
+                    numbers = [int(n) for n in re.findall(r"\d+", row["band"])]
+                    low, high = numbers[0], numbers[-1]
+                    self.assertEqual(low, next_level)
+                    self.assertEqual(row["hospitals"], high - low + 1)
+                    next_level = high + 1
+                self.assertEqual(next_level, maximum + 1)
+
+    def test_progress_empty_zero_only_and_view_only_states(self):
+        self.assertEqual(self.build()["progress"], [{"band": "尚未通关", "hospitals": 0}])
+        players = [{"hospital_id": 1, "highest_cleared_level": 0, "active_attempt_id": "played"},
+                   {"hospital_id": 2, "highest_cleared_level": 10000}]
+        progress = self.build(players=players, max_open_level=0)["progress"]
+        self.assertEqual(progress, [{"band": "尚未通关", "hospitals": 1}])
+        self.assertTrue(all(p["hospitals"] == 0 for p in self.build(max_open_level=110)["progress"]))
+
+    def test_missing_catalog_is_an_explicit_source_failure(self):
+        with self.assertRaisesRegex(RuntimeError, "catalog is unavailable"):
+            load_bacteria_stats(object(), lambda *args: [], self.now, "Asia/Tokyo")
+
     def test_sql_is_parameterized_read_only_and_uses_utc_bounds(self):
         calls = []
         def query(conn, sql, params=()):
             calls.append((sql, params))
-            return []
-        load_bacteria_stats(object(), query, self.now, "Asia/Tokyo")
-        self.assertEqual(len(calls), 4)
+            return [{"max_open_level": 110}] if "t_bacteria_level_catalog" in sql else []
+        data = load_bacteria_stats(object(), query, self.now, "Asia/Tokyo")
+        self.assertEqual(len(calls), 5)
+        self.assertEqual(data["progress"][-1]["band"], "101至110关")
         for sql, params in calls:
             self.assertEqual(sql.count("%s"), len(params))
             self.assertNotRegex(sql.lower(), r"\b(insert|update|delete|alter|drop)\b")

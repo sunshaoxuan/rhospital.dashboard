@@ -22,7 +22,26 @@ def rate(numerator, denominator):
     return round(numerator / denominator * 100, 2) if denominator else None
 
 
-def build_bacteria_stats(events, purchases, players, levels, now, zone_id):
+def progress_distribution(players, max_open_level):
+    counts = Counter(max(0, p.get("highest_cleared_level") or 0) for p in players
+        if p.get("last_settled_attempt_id") or p.get("active_attempt_id"))
+    highest = max(max_open_level, max(counts, default=0))
+    # Keep at most eight positive ranges, using readable 1/2/5 decade steps.
+    minimum_step = max(1, (highest + 7) // 8)
+    decade = 10 ** (len(str(minimum_step)) - 1)
+    step = next(factor * decade for factor in (1, 2, 5, 10)
+                if factor * decade >= minimum_step)
+    progress = [{"band": "尚未通关", "hospitals": counts[0]}]
+    for low in range(1, highest + 1, step):
+        high = min(low + step - 1, highest)
+        progress.append({
+            "band": f"第{low}关" if low == high else f"{low}至{high}关",
+            "hospitals": sum(count for level, count in counts.items() if low <= level <= high),
+        })
+    return progress
+
+
+def build_bacteria_stats(events, purchases, players, levels, now, zone_id, max_open_level):
     zone = ZoneInfo(zone_id)
     now = now.astimezone(zone)
     first_day = now.date() - timedelta(days=6)
@@ -128,14 +147,7 @@ def build_bacteria_stats(events, purchases, players, levels, now, zone_id):
         "max_retry": max(retries) if retries else None,
         "active_attempts": sum(bool(p.get("active_attempt_id")) for p in players),
     }
-    progress_counts = Counter()
-    for p in players:
-        if not (p.get("last_settled_attempt_id") or p.get("active_attempt_id")):
-            continue
-        level = p.get("highest_cleared_level") or 0
-        band = "尚未通关" if level == 0 else "1至5关" if level <= 5 else "6至10关" if level <= 10 else "11至20关" if level <= 20 else "21至50关" if level <= 50 else "51关及以上"
-        progress_counts[band] += 1
-    progress = [{"band": b, "hospitals": progress_counts[b]} for b in ("尚未通关", "1至5关", "6至10关", "11至20关", "21至50关", "51关及以上")]
+    progress = progress_distribution(players, max_open_level)
     retry_distribution = [{"band": b, "wins": sum(low <= r <= high for r in retries)}
         for b, low, high in (("0次", 0, 0), ("1次", 1, 1), ("2次", 2, 2), ("3至5次", 3, 5), ("6次及以上", 6, float("inf")))]
     ranked = sorted((p for p in people.values() if p["settlements"] or p["purchase_count"] or p["empty_requests"]),
@@ -198,11 +210,25 @@ def load_bacteria_stats(conn, query_list, now, zone_id):
                count(distinct hospital_id) as hospitals
         from rewards group by level order by level
         """, bounds)
-    return build_bacteria_stats(events, purchases, players, levels, now, zone_id)
+    catalog = query_list(conn, """
+        with catalog as materialized (
+            select payload::jsonb as data from t_bacteria_level_catalog where id = 1
+        )
+        select (select coalesce(max(n), 0)
+                from jsonb_array_elements(data->'levels') with ordinality as p(level, n)
+                where n <= (data #>> '{settings,openThrough}')::integer
+                  and (level->>'enabled')::boolean
+                  and jsonb_array_length(level->'publishedTiers') > 0) as max_open_level
+        from catalog
+        """)
+    if not catalog:
+        raise RuntimeError("bacteria lab level catalog is unavailable")
+    return build_bacteria_stats(events, purchases, players, levels, now, zone_id,
+                               catalog[0]["max_open_level"])
 
 
 def unavailable_bacteria_stats(error, now, zone_id):
-    result = build_bacteria_stats([], [], [], [], now, zone_id)
+    result = build_bacteria_stats([], [], [], [], now, zone_id, 0)
     result["sourceError"] = str(error)
     result["summary"] = {}
     return result

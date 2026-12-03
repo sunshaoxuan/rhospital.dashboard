@@ -1,0 +1,118 @@
+[
+  {
+    "scenario": "real",
+    "viewport": 1440,
+    "geometry": {
+      "canvas": {
+        "width": 554.9375,
+        "height": 260
+      },
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "labels": [
+        "尚未通关",
+        "1至20关",
+        "21至40关",
+        "41至60关",
+        "61至80关",
+        "81至100关",
+        "101至110关"
+      ],
+      "ticks": [
+        "尚未通关",
+        "1至20关",
+        "21至40关",
+        "41至60关",
+        "61至80关",
+        "81至100关",
+        "101至110关"
+      ],
+      "values": [
+        41,
+        176,
+        619,
+        43,
+        14,
+        6,
+        12
+      ],
+      "direction": "y",
+      "glyphs": [
+        {
+          "text": "尚未通关",
+          "left": 22.15234375,
+          "right": 71.15234375,
+          "top": 42.99821428571428,
+          "bottom": 53.99821428571428,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "1至20关",
+          "left": 27.130859375,
+          "right": 71.15234375,
+          "top": 70.36964285714285,
+          "bottom": 81.36964285714285,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "21至40关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 97.74107142857143,
+          "bottom": 108.74107142857143,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "41至60关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 125.11250000000001,
+          "bottom": 136.1125,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "61至80关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 152.48392857142858,
+          "bottom": 163.48392857142858,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "81至100关",
+          "left": 12.783203125,
+          "right": 71.15234375,
+          "top": 179.85535714285714,
+          "bottom": 190.85535714285714,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "101至110关",
+          "left": 8,
+          "right": 71.15234375,
+          "top": 207.2267857142857,
+          "bottom": 218.2267857142857,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "chartArea": {
+        "left": 81.15234375,
+        "top": 36,
+        "right": 540.9892578125,
+        "bottom": 227.6,
+        "height": 191.6,
+        "width": 459.8369140625
+      },
+      "labelOffset": 0,
+      "barCenters": [
+        49.68571428571428,
+        77.05714285714285,
+        104.42857142857143,
+        131.8,
+        159.17142857142858,
+        186.54285714285714,
+        213.9142857142857
+      ]
+    }
+  }
+]

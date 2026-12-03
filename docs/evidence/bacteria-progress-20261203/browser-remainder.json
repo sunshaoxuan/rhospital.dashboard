@@ -1,0 +1,30 @@
+[
+  {
+    "scenario": "error",
+    "viewport": 320,
+    "geometry": {
+      "canvas": {
+        "width": 270,
+        "height": 200
+      },
+      "viewport": 320,
+      "documentWidth": 320,
+      "labels": [],
+      "ticks": [],
+      "values": [],
+      "direction": "y",
+      "glyphs": [],
+      "chartArea": {
+        "left": 12,
+        "top": 36,
+        "right": 263.6630859375,
+        "bottom": 167.6,
+        "height": 131.6,
+        "width": 251.6630859375
+      }
+    },
+    "tooltip": null,
+    "console_errors": [],
+    "failed_requests": []
+  }
+]

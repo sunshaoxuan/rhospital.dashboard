@@ -1,0 +1,486 @@
+[
+  {
+    "scenario": "real",
+    "viewport": 1440,
+    "geometry": {
+      "canvas": {
+        "width": 554.9375,
+        "height": 260
+      },
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "labels": [
+        "尚未通关",
+        "1至20关",
+        "21至40关",
+        "41至60关",
+        "61至80关",
+        "81至100关",
+        "101至110关"
+      ],
+      "ticks": [
+        "尚未通关",
+        "1至20关",
+        "21至40关",
+        "41至60关",
+        "61至80关",
+        "81至100关",
+        "101至110关"
+      ],
+      "values": [
+        41,
+        176,
+        619,
+        43,
+        14,
+        6,
+        12
+      ],
+      "direction": "y",
+      "glyphs": [
+        {
+          "text": "尚未通关",
+          "left": 22.15234375,
+          "right": 71.15234375,
+          "top": 43.99821428571428,
+          "bottom": 54.99821428571428,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "1至20关",
+          "left": 27.130859375,
+          "right": 71.15234375,
+          "top": 71.36964285714285,
+          "bottom": 82.36964285714285,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "21至40关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 98.74107142857143,
+          "bottom": 109.74107142857143,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "41至60关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 126.11250000000001,
+          "bottom": 137.1125,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "61至80关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 153.48392857142858,
+          "bottom": 164.48392857142858,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "81至100关",
+          "left": 12.783203125,
+          "right": 71.15234375,
+          "top": 180.85535714285714,
+          "bottom": 191.85535714285714,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "101至110关",
+          "left": 8,
+          "right": 71.15234375,
+          "top": 208.2267857142857,
+          "bottom": 219.2267857142857,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "chartArea": {
+        "left": 81.15234375,
+        "top": 36,
+        "right": 540.9892578125,
+        "bottom": 227.6,
+        "height": 191.6,
+        "width": 459.8369140625
+      },
+      "labelOffset": 1,
+      "barCenters": [
+        49.68571428571428,
+        77.05714285714285,
+        104.42857142857143,
+        131.8,
+        159.17142857142858,
+        186.54285714285714,
+        213.9142857142857
+      ]
+    },
+    "tooltip": {
+      "title": [
+        "101至110关"
+      ],
+      "body": [
+        {
+          "before": [],
+          "lines": [
+            "医院: 12"
+          ],
+          "after": []
+        }
+      ]
+    },
+    "console_errors": [],
+    "failed_requests": []
+  },
+  {
+    "scenario": "real",
+    "viewport": 320,
+    "geometry": {
+      "canvas": {
+        "width": 270,
+        "height": 200
+      },
+      "viewport": 320,
+      "documentWidth": 320,
+      "labels": [
+        "尚未通关",
+        "1至20关",
+        "21至40关",
+        "41至60关",
+        "61至80关",
+        "81至100关",
+        "101至110关"
+      ],
+      "ticks": [
+        "尚未通关",
+        "1至20关",
+        "21至40关",
+        "41至60关",
+        "61至80关",
+        "81至100关",
+        "101至110关"
+      ],
+      "values": [
+        41,
+        176,
+        619,
+        43,
+        14,
+        6,
+        12
+      ],
+      "direction": "y",
+      "glyphs": [
+        {
+          "text": "尚未通关",
+          "left": 22.15234375,
+          "right": 71.15234375,
+          "top": 39.7125,
+          "bottom": 50.7125,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "1至20关",
+          "left": 27.130859375,
+          "right": 71.15234375,
+          "top": 58.51249999999999,
+          "bottom": 69.51249999999999,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "21至40关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 77.3125,
+          "bottom": 88.3125,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "41至60关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 96.1125,
+          "bottom": 107.1125,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "61至80关",
+          "left": 19.45703125,
+          "right": 71.15234375,
+          "top": 114.91250000000001,
+          "bottom": 125.91250000000001,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "81至100关",
+          "left": 12.783203125,
+          "right": 71.15234375,
+          "top": 133.71249999999998,
+          "bottom": 144.71249999999998,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "101至110关",
+          "left": 8,
+          "right": 71.15234375,
+          "top": 152.5125,
+          "bottom": 163.5125,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "chartArea": {
+        "left": 81.15234375,
+        "top": 36,
+        "right": 256.9892578125,
+        "bottom": 167.6,
+        "height": 131.6,
+        "width": 175.8369140625
+      },
+      "labelOffset": 1,
+      "barCenters": [
+        45.4,
+        64.19999999999999,
+        83,
+        101.8,
+        120.60000000000001,
+        139.39999999999998,
+        158.2
+      ]
+    },
+    "tooltip": {
+      "title": [
+        "101至110关"
+      ],
+      "body": [
+        {
+          "before": [],
+          "lines": [
+            "医院: 12"
+          ],
+          "after": []
+        }
+      ]
+    },
+    "console_errors": [],
+    "failed_requests": []
+  },
+  {
+    "scenario": "large",
+    "viewport": 320,
+    "geometry": {
+      "canvas": {
+        "width": 270,
+        "height": 200
+      },
+      "viewport": 320,
+      "documentWidth": 320,
+      "labels": [
+        "尚未通关",
+        "1至1000关",
+        "1001至2000关",
+        "2001至3000关",
+        "3001至4000关",
+        "4001至5000关",
+        "5001至6000关",
+        "6001至7000关",
+        "7001至8000关"
+      ],
+      "ticks": [
+        "尚未通关",
+        "1至1000关",
+        "1001至2000关",
+        "2001至3000关",
+        "3001至4000关",
+        "4001至5000关",
+        "5001至6000关",
+        "6001至7000关",
+        "7001至8000关"
+      ],
+      "values": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direction": "y",
+      "glyphs": [
+        {
+          "text": "尚未通关",
+          "left": 36.390625,
+          "right": 85.390625,
+          "top": 37.62361111111111,
+          "bottom": 48.62361111111111,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "1至1000关",
+          "left": 28.021484375,
+          "right": 85.390625,
+          "top": 52.24583333333333,
+          "bottom": 63.24583333333333,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "1001至2000关",
+          "left": 8,
+          "right": 85.390625,
+          "top": 66.86805555555556,
+          "bottom": 77.86805555555556,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "2001至3000关",
+          "left": 7,
+          "right": 85.390625,
+          "top": 81.49027777777778,
+          "bottom": 92.49027777777778,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "3001至4000关",
+          "left": 7,
+          "right": 85.390625,
+          "top": 96.1125,
+          "bottom": 107.1125,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "4001至5000关",
+          "left": 7,
+          "right": 85.390625,
+          "top": 110.73472222222223,
+          "bottom": 121.73472222222223,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "5001至6000关",
+          "left": 7,
+          "right": 85.390625,
+          "top": 125.35694444444442,
+          "bottom": 136.35694444444442,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "6001至7000关",
+          "left": 7,
+          "right": 85.390625,
+          "top": 139.97916666666669,
+          "bottom": 150.97916666666669,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "7001至8000关",
+          "left": 7,
+          "right": 85.390625,
+          "top": 154.6013888888889,
+          "bottom": 165.6013888888889,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "chartArea": {
+        "left": 95.390625,
+        "top": 36,
+        "right": 263.6630859375,
+        "bottom": 167.6,
+        "height": 131.6,
+        "width": 168.2724609375
+      },
+      "labelOffset": 1,
+      "barCenters": [
+        43.31111111111111,
+        57.93333333333333,
+        72.55555555555556,
+        87.17777777777778,
+        101.8,
+        116.42222222222223,
+        131.04444444444442,
+        145.66666666666669,
+        160.2888888888889
+      ]
+    },
+    "tooltip": null,
+    "console_errors": [],
+    "failed_requests": []
+  },
+  {
+    "scenario": "empty",
+    "viewport": 320,
+    "geometry": {
+      "canvas": {
+        "width": 270,
+        "height": 200
+      },
+      "viewport": 320,
+      "documentWidth": 320,
+      "labels": [
+        "尚未通关"
+      ],
+      "ticks": [
+        "尚未通关"
+      ],
+      "values": [
+        0
+      ],
+      "direction": "y",
+      "glyphs": [
+        {
+          "text": "尚未通关",
+          "left": 7,
+          "right": 56,
+          "top": 96.1125,
+          "bottom": 107.1125,
+          "font": "12px \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "chartArea": {
+        "left": 66,
+        "top": 36,
+        "right": 263.6630859375,
+        "bottom": 167.6,
+        "height": 131.6,
+        "width": 197.6630859375
+      },
+      "labelOffset": 1,
+      "barCenters": [
+        101.8
+      ]
+    },
+    "tooltip": null,
+    "console_errors": [],
+    "failed_requests": []
+  },
+  {
+    "scenario": "error",
+    "viewport": 320,
+    "geometry": {
+      "canvas": {
+        "width": 270,
+        "height": 200
+      },
+      "viewport": 320,
+      "documentWidth": 320,
+      "labels": [],
+      "ticks": [],
+      "values": [],
+      "direction": "y",
+      "glyphs": [],
+      "chartArea": {
+        "left": 12,
+        "top": 36,
+        "right": 263.6630859375,
+        "bottom": 167.6,
+        "height": 131.6,
+        "width": 251.6630859375
+      },
+      "labelOffset": 1,
+      "barCenters": []
+    },
+    "tooltip": null,
+    "console_errors": [],
+    "failed_requests": []
+  }
+]

@@ -694,7 +694,7 @@
             <div class="panel"><h2>每日挑战与购买</h2><div class="chart-box"><canvas id="bacteriaDailyChart"></canvas></div><div class="note">左轴为挑战次数，右轴为购买机会次数。</div></div>
             <div class="panel"><h2>各时段挑战次数</h2><div class="chart-box"><canvas id="bacteriaHourlyChart"></canvas></div></div>
             <div class="panel"><h2>最近7天每日活跃医院数</h2><div class="chart-box"><canvas id="bacteriaActiveDailyChart"></canvas></div></div>
-            <div class="panel"><h2>最高已通关关卡</h2><div class="chart-box"><canvas id="bacteriaProgressChart"></canvas></div></div>
+            <div class="panel"><h2>最高已通关关卡</h2><div class="chart-box"><canvas id="bacteriaProgressChart"></canvas></div><div class="note">按已开放关卡与最高通关进度自动分段，仅统计曾开始挑战的医院。</div></div>
             <div class="panel wide"><h2>通关前连败次数分布</h2><div class="chart-box"><canvas id="bacteriaRetryChart"></canvas></div><div class="note">统计同一医院两次通关之间的失败次数，可能跨关卡，也包含重玩。最近7天内第一次通关前的失败，以及最后一次通关后的失败，不计入此项。</div></div>
             <div class="panel wide"><h2>每日明细</h2><div class="table-scroll clinic-table"><table><thead><tr><th>日期</th><th>活跃医院</th><th>挑战次数</th><th>通关</th><th>失败</th><th>购买医院</th><th>购买次数</th><th>元宝消耗</th><th>无机会进入</th></tr></thead><tbody id="bacteriaDailyRows"></tbody></table></div></div>
             <div class="panel wide"><h2>购买机会次数前50名</h2><div class="table-scroll clinic-table"><table><thead><tr><th>医院</th><th>院长</th><th>购买次数</th><th>元宝消耗</th><th>活跃天数</th><th>挑战次数</th><th>失败</th><th>最高通关</th></tr></thead><tbody id="bacteriaBuyerRows"></tbody></table></div></div>
@@ -1251,8 +1251,12 @@
             ['bacteriaRetryChart', data.retryDistribution, 'band', '通关区间数', '#db7168']
         ]) {
             const items = available ? list || [] : [];
+            const options = id === 'bacteriaProgressChart' ? {
+                indexAxis: 'y', interaction: {axis: 'y'}, layout: {padding: 4},
+                scales: {x: {beginAtZero: true, ticks: {precision: 0}}, y: {ticks: {autoSkip: false, labelOffset: 1}}}
+            } : {};
             upsertChart(id, 'bar', id, {labels: items.map(r => r[key]),
-                datasets: [{label, data: items.map(r => r.hospitals ?? r.wins), backgroundColor: color}]});
+                datasets: [{label, data: items.map(r => r.hospitals ?? r.wins), backgroundColor: color}]}, options);
         }
         renderSimpleRows('bacteriaDailyRows', rows, ['day', 'active_hospitals', 'settlements', 'wins', 'losses', 'buyers', 'purchase_count', 'yuanbao', 'empty_requests']);
         const hospitalCell = row => '<td>' + escapeHtml(row.hospital_name || '医院') + '<div class="hint">ID ' + escapeHtml(row.hospital_id) + '</div></td>';

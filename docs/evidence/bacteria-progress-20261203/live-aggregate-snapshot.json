@@ -1,0 +1,959 @@
+{
+  "duration_seconds": 0.71,
+  "data": {
+    "generatedAt": "2026-12-03T22:01:58.490835+09:00",
+    "zoneId": "Asia/Tokyo",
+    "sourceError": null,
+    "windowStart": "2026-11-27",
+    "windowEnd": "2026-12-03",
+    "observedSettlementStart": "2026-11-27T00:00:24.835475+09:00",
+    "summary": {
+      "state_hospitals": 1385,
+      "ever_played_hospitals": 911,
+      "active_hospitals": 63,
+      "settlements": 1616,
+      "wins": 525,
+      "losses": 1091,
+      "win_rate": 32.49,
+      "buyers": 3,
+      "purchase_count": 6,
+      "yuanbao": 30,
+      "repeat_buyers": 1,
+      "active_buyer_rate": 4.76,
+      "per_active_day": 10.16,
+      "empty_requests": 65,
+      "empty_hospitals": 14,
+      "retry_samples": 479,
+      "avg_retry": 1.26,
+      "max_retry": 19,
+      "active_attempts": 93
+    },
+    "dailyTrend": [
+      {
+        "day": "2026-11-27",
+        "wins": 44,
+        "losses": 111,
+        "settlements": 155,
+        "active_hospitals": 21,
+        "purchase_count": 0,
+        "buyers": 0,
+        "yuanbao": 0,
+        "empty_requests": 17
+      },
+      {
+        "day": "2026-11-28",
+        "wins": 118,
+        "losses": 186,
+        "settlements": 304,
+        "active_hospitals": 23,
+        "purchase_count": 0,
+        "buyers": 0,
+        "yuanbao": 0,
+        "empty_requests": 1
+      },
+      {
+        "day": "2026-11-29",
+        "wins": 64,
+        "losses": 112,
+        "settlements": 176,
+        "active_hospitals": 19,
+        "purchase_count": 0,
+        "buyers": 0,
+        "yuanbao": 0,
+        "empty_requests": 11
+      },
+      {
+        "day": "2026-11-30",
+        "wins": 45,
+        "losses": 208,
+        "settlements": 253,
+        "active_hospitals": 25,
+        "purchase_count": 1,
+        "buyers": 1,
+        "yuanbao": 5,
+        "empty_requests": 10
+      },
+      {
+        "day": "2026-12-01",
+        "wins": 94,
+        "losses": 159,
+        "settlements": 253,
+        "active_hospitals": 26,
+        "purchase_count": 1,
+        "buyers": 1,
+        "yuanbao": 5,
+        "empty_requests": 14
+      },
+      {
+        "day": "2026-12-02",
+        "wins": 112,
+        "losses": 168,
+        "settlements": 280,
+        "active_hospitals": 21,
+        "purchase_count": 0,
+        "buyers": 0,
+        "yuanbao": 0,
+        "empty_requests": 8
+      },
+      {
+        "day": "2026-12-03",
+        "wins": 48,
+        "losses": 147,
+        "settlements": 195,
+        "active_hospitals": 24,
+        "purchase_count": 4,
+        "buyers": 1,
+        "yuanbao": 20,
+        "empty_requests": 4
+      }
+    ],
+    "hourly": [
+      {
+        "hour": 0,
+        "wins": 38,
+        "losses": 114
+      },
+      {
+        "hour": 1,
+        "wins": 32,
+        "losses": 65
+      },
+      {
+        "hour": 2,
+        "wins": 5,
+        "losses": 34
+      },
+      {
+        "hour": 3,
+        "wins": 22,
+        "losses": 33
+      },
+      {
+        "hour": 4,
+        "wins": 6,
+        "losses": 20
+      },
+      {
+        "hour": 5,
+        "wins": 1,
+        "losses": 6
+      },
+      {
+        "hour": 6,
+        "wins": 5,
+        "losses": 5
+      },
+      {
+        "hour": 7,
+        "wins": 4,
+        "losses": 2
+      },
+      {
+        "hour": 8,
+        "wins": 9,
+        "losses": 22
+      },
+      {
+        "hour": 9,
+        "wins": 6,
+        "losses": 22
+      },
+      {
+        "hour": 10,
+        "wins": 8,
+        "losses": 39
+      },
+      {
+        "hour": 11,
+        "wins": 31,
+        "losses": 60
+      },
+      {
+        "hour": 12,
+        "wins": 34,
+        "losses": 52
+      },
+      {
+        "hour": 13,
+        "wins": 53,
+        "losses": 76
+      },
+      {
+        "hour": 14,
+        "wins": 20,
+        "losses": 49
+      },
+      {
+        "hour": 15,
+        "wins": 17,
+        "losses": 48
+      },
+      {
+        "hour": 16,
+        "wins": 22,
+        "losses": 60
+      },
+      {
+        "hour": 17,
+        "wins": 6,
+        "losses": 28
+      },
+      {
+        "hour": 18,
+        "wins": 22,
+        "losses": 55
+      },
+      {
+        "hour": 19,
+        "wins": 42,
+        "losses": 56
+      },
+      {
+        "hour": 20,
+        "wins": 33,
+        "losses": 66
+      },
+      {
+        "hour": 21,
+        "wins": 45,
+        "losses": 96
+      },
+      {
+        "hour": 22,
+        "wins": 21,
+        "losses": 39
+      },
+      {
+        "hour": 23,
+        "wins": 43,
+        "losses": 44
+      }
+    ],
+    "progress": [
+      {
+        "band": "尚未通关",
+        "hospitals": 41
+      },
+      {
+        "band": "1至20关",
+        "hospitals": 176
+      },
+      {
+        "band": "21至40关",
+        "hospitals": 619
+      },
+      {
+        "band": "41至60关",
+        "hospitals": 43
+      },
+      {
+        "band": "61至80关",
+        "hospitals": 14
+      },
+      {
+        "band": "81至100关",
+        "hospitals": 6
+      },
+      {
+        "band": "101至110关",
+        "hospitals": 12
+      }
+    ],
+    "retryDistribution": [
+      {
+        "band": "0次",
+        "wins": 289
+      },
+      {
+        "band": "1次",
+        "wins": 82
+      },
+      {
+        "band": "2次",
+        "wins": 32
+      },
+      {
+        "band": "3至5次",
+        "wins": 47
+      },
+      {
+        "band": "6次及以上",
+        "wins": 29
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "first_clears": 10,
+        "replay_clears": 2,
+        "hospitals": 12
+      },
+      {
+        "level": 2,
+        "first_clears": 11,
+        "replay_clears": 0,
+        "hospitals": 11
+      },
+      {
+        "level": 3,
+        "first_clears": 12,
+        "replay_clears": 0,
+        "hospitals": 12
+      },
+      {
+        "level": 4,
+        "first_clears": 11,
+        "replay_clears": 1,
+        "hospitals": 12
+      },
+      {
+        "level": 5,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 6,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 7,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 8,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 9,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 10,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 11,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 12,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 13,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 14,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 15,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 16,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 17,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 18,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 19,
+        "first_clears": 3,
+        "replay_clears": 0,
+        "hospitals": 3
+      },
+      {
+        "level": 20,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 21,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 22,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 23,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 24,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 25,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 26,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 27,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 28,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 29,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 30,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 31,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 32,
+        "first_clears": 3,
+        "replay_clears": 0,
+        "hospitals": 3
+      },
+      {
+        "level": 33,
+        "first_clears": 3,
+        "replay_clears": 0,
+        "hospitals": 3
+      },
+      {
+        "level": 34,
+        "first_clears": 3,
+        "replay_clears": 0,
+        "hospitals": 3
+      },
+      {
+        "level": 35,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 36,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 37,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 38,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 39,
+        "first_clears": 4,
+        "replay_clears": 0,
+        "hospitals": 4
+      },
+      {
+        "level": 40,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 41,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 42,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 43,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 44,
+        "first_clears": 7,
+        "replay_clears": 0,
+        "hospitals": 7
+      },
+      {
+        "level": 45,
+        "first_clears": 7,
+        "replay_clears": 0,
+        "hospitals": 7
+      },
+      {
+        "level": 46,
+        "first_clears": 7,
+        "replay_clears": 0,
+        "hospitals": 7
+      },
+      {
+        "level": 47,
+        "first_clears": 7,
+        "replay_clears": 0,
+        "hospitals": 7
+      },
+      {
+        "level": 48,
+        "first_clears": 8,
+        "replay_clears": 0,
+        "hospitals": 8
+      },
+      {
+        "level": 49,
+        "first_clears": 8,
+        "replay_clears": 0,
+        "hospitals": 8
+      },
+      {
+        "level": 50,
+        "first_clears": 8,
+        "replay_clears": 0,
+        "hospitals": 8
+      },
+      {
+        "level": 51,
+        "first_clears": 9,
+        "replay_clears": 0,
+        "hospitals": 9
+      },
+      {
+        "level": 52,
+        "first_clears": 9,
+        "replay_clears": 0,
+        "hospitals": 9
+      },
+      {
+        "level": 53,
+        "first_clears": 8,
+        "replay_clears": 0,
+        "hospitals": 8
+      },
+      {
+        "level": 54,
+        "first_clears": 9,
+        "replay_clears": 0,
+        "hospitals": 9
+      },
+      {
+        "level": 55,
+        "first_clears": 8,
+        "replay_clears": 0,
+        "hospitals": 8
+      },
+      {
+        "level": 56,
+        "first_clears": 8,
+        "replay_clears": 1,
+        "hospitals": 9
+      },
+      {
+        "level": 57,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 58,
+        "first_clears": 5,
+        "replay_clears": 1,
+        "hospitals": 5
+      },
+      {
+        "level": 59,
+        "first_clears": 7,
+        "replay_clears": 0,
+        "hospitals": 7
+      },
+      {
+        "level": 60,
+        "first_clears": 7,
+        "replay_clears": 0,
+        "hospitals": 7
+      },
+      {
+        "level": 61,
+        "first_clears": 7,
+        "replay_clears": 0,
+        "hospitals": 7
+      },
+      {
+        "level": 62,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 63,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 64,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 65,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 66,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 67,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 68,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 69,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 70,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 71,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 72,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 73,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 74,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 75,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 76,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 77,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 78,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 79,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 80,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 81,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 82,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 83,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 84,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 85,
+        "first_clears": 6,
+        "replay_clears": 0,
+        "hospitals": 6
+      },
+      {
+        "level": 86,
+        "first_clears": 3,
+        "replay_clears": 0,
+        "hospitals": 3
+      },
+      {
+        "level": 87,
+        "first_clears": 3,
+        "replay_clears": 0,
+        "hospitals": 3
+      },
+      {
+        "level": 88,
+        "first_clears": 3,
+        "replay_clears": 0,
+        "hospitals": 3
+      },
+      {
+        "level": 89,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 90,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 91,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 92,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 93,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 94,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 95,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 96,
+        "first_clears": 1,
+        "replay_clears": 0,
+        "hospitals": 1
+      },
+      {
+        "level": 97,
+        "first_clears": 2,
+        "replay_clears": 1,
+        "hospitals": 3
+      },
+      {
+        "level": 98,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 99,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 100,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 101,
+        "first_clears": 2,
+        "replay_clears": 1,
+        "hospitals": 3
+      },
+      {
+        "level": 102,
+        "first_clears": 2,
+        "replay_clears": 2,
+        "hospitals": 3
+      },
+      {
+        "level": 103,
+        "first_clears": 7,
+        "replay_clears": 0,
+        "hospitals": 7
+      },
+      {
+        "level": 104,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 105,
+        "first_clears": 5,
+        "replay_clears": 0,
+        "hospitals": 5
+      },
+      {
+        "level": 106,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 107,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 108,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 109,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      },
+      {
+        "level": 110,
+        "first_clears": 2,
+        "replay_clears": 0,
+        "hospitals": 2
+      }
+    ],
+    "hospitals": [],
+    "hospitalCount": 63,
+    "buyerHospitals": [],
+    "limitations": [
+      "统计最近7天（含今天），今天的数据截至最近一次刷新。有通关或失败记录的医院计为活跃医院。",
+      "挑战次数只统计已记录通关或失败的挑战，包含重玩；通关率为通关次数除以挑战次数。记录保留7天，直接退出、尚无结果的挑战和页面访问未完整记录。",
+      "日均挑战按每家医院实际游玩的天数计算，未游玩的日期不计入平均值。",
+      "平均连败统计同一医院两次通关之间的失败次数，可能跨关卡，也包含重玩。最近7天内第一次通关前的失败、最后一次通关后的失败均不计入。失败记录未保存关卡号，无法统计每关首次通关的重试次数。",
+      "购买机会按实际扣除的元宝统计，每次购买将机会补满至5次。记录无法确定每次补了几次机会，也无法推算现金收入。",
+      "机会用完后尝试进入会分别计数，同一医院可能尝试多次。未记录商店浏览和购买意向。",
+      "最高已通关关卡取自玩家当前进度，仅统计曾开始挑战的医院。曾打开实验室的医院包含只查看页面的医院。"
+    ]
+  }
+}

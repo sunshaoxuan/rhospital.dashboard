@@ -1,0 +1,71 @@
+{
+  "scope": "Adaptive bacteria lab progress bands; local candidate, production unchanged",
+  "source_sha256": {
+    "app/bacteria_stats.py": "771ae894871ddb3ddb658372f10ce19521ec44e9b6ecbec96411510b76cc51db",
+    "app/templates/dashboard.html": "ca60b28436b66613a0d762d8b9c1136d28c594c0b962284f72116fb6897fd2b9",
+    "tests/test_bacteria_stats.py": "832ba0044e8d6a19e990ca3f973d0263897730c7837e9c52185d6ee286c62d88"
+  },
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -p test_bacteria_stats.py",
+    "passed": 19,
+    "seconds": 0.09
+  },
+  "live_readonly": {
+    "file": "live-aggregate-snapshot.json",
+    "seconds": 0.71,
+    "eligible_hospitals": 911,
+    "sum_of_bands": 911
+  },
+  "browser": {
+    "engine": "Chrome via Playwright",
+    "environment": "127.0.0.1:18103",
+    "device_scale_factor": 1,
+    "real_data": "Real read-only aggregate snapshot; hospital and buyer detail rows excluded",
+    "fixtures": [
+      "8000-level range",
+      "empty",
+      "source unavailable"
+    ],
+    "functional": "PASS: full labels, integer count axis, tooltip for final band, light/dark, empty/error",
+    "console_errors": 0,
+    "failed_requests": 0,
+    "initial_harness_failure": "Wrong error selector after four completed scenarios; corrected error-only rerun passed",
+    "geometry": [
+      {
+        "scenario": "real",
+        "viewport": 1440,
+        "minimum_glyph_margin": 8,
+        "minimum_label_gap": 16.371428571428567,
+        "maximum_label_to_bar_center_error": 0.1875
+      },
+      {
+        "scenario": "real",
+        "viewport": 320,
+        "minimum_glyph_margin": 8,
+        "minimum_label_gap": 7.799999999999969,
+        "maximum_label_to_bar_center_error": 0.1875
+      },
+      {
+        "scenario": "large",
+        "viewport": 320,
+        "minimum_glyph_margin": 7,
+        "minimum_label_gap": 3.6222222222221916,
+        "maximum_label_to_bar_center_error": 0.1875
+      }
+    ]
+  },
+  "visual_review": {
+    "external_gemini": "Unavailable: live models directory contained no Gemini IDs",
+    "primary_review": "PASS: actual desktop and mobile screenshots inspected; complete panel borders and labels, aligned bars, legible note and no page overflow",
+    "screenshots": [
+      "real-1440-page.png",
+      "real-1440-chart.png",
+      "real-320-chart.png",
+      "real-320-dark-chart.png",
+      "large-320-chart.png",
+      "empty-320-chart.png",
+      "error-320-chart.png"
+    ]
+  },
+  "release": "Not executed. Existing release scripts own full unit tests, image build and production health checks."
+}
