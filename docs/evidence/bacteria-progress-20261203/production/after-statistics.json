@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-03T13:17:53.586356+00:00",
+  "source_health_http": 200,
+  "source_health": {
+    "status": "ok",
+    "in_recovery": true,
+    "transaction_read_only": true,
+    "replay_paused": false,
+    "receiver_status": "streaming",
+    "receive_delay_seconds": 0.187,
+    "replay_delay_seconds": 0.199,
+    "wal_lag_bytes": 0.0
+  },
+  "stats_http": 200,
+  "source_error": null,
+  "progress": [
+    {
+      "band": "尚未通关",
+      "hospitals": 41
+    },
+    {
+      "band": "1至20关",
+      "hospitals": 176
+    },
+    {
+      "band": "21至40关",
+      "hospitals": 619
+    },
+    {
+      "band": "41至60关",
+      "hospitals": 43
+    },
+    {
+      "band": "61至80关",
+      "hospitals": 14
+    },
+    {
+      "band": "81至100关",
+      "hospitals": 6
+    },
+    {
+      "band": "101至110关",
+      "hospitals": 12
+    }
+  ],
+  "eligible_hospitals": 911,
+  "unauthorized_http": 401
+}

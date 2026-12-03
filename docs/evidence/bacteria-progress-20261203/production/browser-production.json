@@ -1,0 +1,247 @@
+{
+  "url": "https://ccnode.briconbric.com/rhdashboard/",
+  "version": "a843094-level-bands-20261203",
+  "data": "Live production aggregate; no injected fixture",
+  "desktop": {
+    "viewport": {
+      "width": 1440,
+      "height": 1000,
+      "dpr": 1
+    },
+    "panel": {
+      "x": 823.5625,
+      "y": 563.15625,
+      "width": 588.9375,
+      "height": 366.1875,
+      "top": 563.15625,
+      "right": 1412.5,
+      "bottom": 929.34375,
+      "left": 823.5625
+    },
+    "labels": [
+      "尚未通关",
+      "1至20关",
+      "21至40关",
+      "41至60关",
+      "61至80关",
+      "81至100关",
+      "101至110关"
+    ],
+    "counts": [
+      42,
+      176,
+      619,
+      43,
+      14,
+      6,
+      12
+    ],
+    "scrollWidth": 1425,
+    "glyphs": [
+      {
+        "label": "尚未通关",
+        "left": 23.15234375,
+        "right": 70.15234375,
+        "top": 43.99821428571428,
+        "bottom": 54.99821428571428,
+        "centerError": 0.1875
+      },
+      {
+        "label": "1至20关",
+        "left": 27.130859375,
+        "right": 70.15234375,
+        "top": 71.36964285714285,
+        "bottom": 82.36964285714285,
+        "centerError": 0.1875
+      },
+      {
+        "label": "21至40关",
+        "left": 19.45703125,
+        "right": 70.15234375,
+        "top": 98.74107142857143,
+        "bottom": 109.74107142857143,
+        "centerError": 0.1875
+      },
+      {
+        "label": "41至60关",
+        "left": 19.45703125,
+        "right": 70.15234375,
+        "top": 126.11250000000001,
+        "bottom": 137.1125,
+        "centerError": 0.1875
+      },
+      {
+        "label": "61至80关",
+        "left": 19.45703125,
+        "right": 70.15234375,
+        "top": 153.48392857142858,
+        "bottom": 164.48392857142858,
+        "centerError": 0.1875
+      },
+      {
+        "label": "81至100关",
+        "left": 12.783203125,
+        "right": 70.15234375,
+        "top": 180.85535714285714,
+        "bottom": 191.85535714285714,
+        "centerError": 0.1875
+      },
+      {
+        "label": "101至110关",
+        "left": 8,
+        "right": 70.15234375,
+        "top": 208.2267857142857,
+        "bottom": 219.2267857142857,
+        "centerError": 0.1875
+      }
+    ],
+    "minimumGlyphMargin": 8,
+    "minimumLabelGap": 16.371428571428567,
+    "maximumCenterError": 0.1875,
+    "barErrors": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "mobile": {
+    "viewport": {
+      "width": 320,
+      "height": 1000,
+      "dpr": 1
+    },
+    "panel": {
+      "x": 12,
+      "y": 476.609375,
+      "width": 281,
+      "height": 303.4375,
+      "top": 476.609375,
+      "right": 293,
+      "bottom": 780.046875,
+      "left": 12
+    },
+    "labels": [
+      "尚未通关",
+      "1至20关",
+      "21至40关",
+      "41至60关",
+      "61至80关",
+      "81至100关",
+      "101至110关"
+    ],
+    "counts": [
+      42,
+      176,
+      619,
+      43,
+      14,
+      6,
+      12
+    ],
+    "scrollWidth": 305,
+    "glyphs": [
+      {
+        "label": "尚未通关",
+        "left": 23.15234375,
+        "right": 70.15234375,
+        "top": 39.7125,
+        "bottom": 50.7125,
+        "centerError": 0.1875
+      },
+      {
+        "label": "1至20关",
+        "left": 27.130859375,
+        "right": 70.15234375,
+        "top": 58.51249999999999,
+        "bottom": 69.51249999999999,
+        "centerError": 0.1875
+      },
+      {
+        "label": "21至40关",
+        "left": 19.45703125,
+        "right": 70.15234375,
+        "top": 77.3125,
+        "bottom": 88.3125,
+        "centerError": 0.1875
+      },
+      {
+        "label": "41至60关",
+        "left": 19.45703125,
+        "right": 70.15234375,
+        "top": 96.1125,
+        "bottom": 107.1125,
+        "centerError": 0.1875
+      },
+      {
+        "label": "61至80关",
+        "left": 19.45703125,
+        "right": 70.15234375,
+        "top": 114.91250000000001,
+        "bottom": 125.91250000000001,
+        "centerError": 0.1875
+      },
+      {
+        "label": "81至100关",
+        "left": 12.783203125,
+        "right": 70.15234375,
+        "top": 133.71249999999998,
+        "bottom": 144.71249999999998,
+        "centerError": 0.1875
+      },
+      {
+        "label": "101至110关",
+        "left": 8,
+        "right": 70.15234375,
+        "top": 152.5125,
+        "bottom": 163.5125,
+        "centerError": 0.1875
+      }
+    ],
+    "minimumGlyphMargin": 8,
+    "minimumLabelGap": 7.799999999999969,
+    "maximumCenterError": 0.1875,
+    "barErrors": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "tooltip": {
+    "title": [
+      "101至110关"
+    ],
+    "body": [
+      {
+        "before": [],
+        "lines": [
+          "医院: 12"
+        ],
+        "after": []
+      }
+    ],
+    "opacity": 1
+  },
+  "requests": [
+    {
+      "method": "Network.responseReceived",
+      "url": "https://ccnode.briconbric.com/rhdashboard/api/bacteria-lab-stats",
+      "status": 200
+    },
+    {
+      "method": "Network.responseReceived",
+      "url": "https://ccnode.briconbric.com/rhdashboard/api/bacteria-lab-stats",
+      "status": 200
+    }
+  ],
+  "consoleErrors": [],
+  "screenshotMethod": "CDP native viewport capture; panel crops are exact unscaled regions of these images",
+  "screenshotNote": "Final desktop and mobile screenshots were each captured after reload at their target viewport. Chart.js resizing can leave an intermediate canvas raster in screenshots; final evidence uses stable native viewport captures."
+}

@@ -1,0 +1,45 @@
+{
+  "statistics": {
+    "container": "rhospital-statistics-api",
+    "running_image": "sha256:17af2f996c91f3b7fcf76aa13d76ffdcfc457848c13cb9132e757755c9019f2e",
+    "status": "running",
+    "config_sha256": "9cd8c5e4050dcbde5bb546f0980848a1323c63489360300a1392369b3cd3d8c1",
+    "layers": [
+      "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+      "sha256:dc8af65e94dc68431087c659ec8fe872bd0554ddbfd8c82fdab7ce035d778857",
+      "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+      "sha256:7283aa26293991a17d79b1cdb1da7786e3242b5caa67439cec6964ee545ff2b8",
+      "sha256:1aaee1f8588ab45fcc4cbe158d9b0058f667cc593e9952048d1e5a0693d93684",
+      "sha256:d550796e26da9a5acd329db7bb293cfefa2da45377e12bd24ea5b49f226d15d5",
+      "sha256:94ca8303440faf1f1d3999f6370f5a63ac3070222ae159da18b3ca0c348985a8",
+      "sha256:352d1bd2c538591440f935194de9c34f9f0d0237414cfc4915302d195e61da40"
+    ],
+    "source_sha256": {
+      "/app/app/bacteria_stats.py": "771ae894871ddb3ddb658372f10ce19521ec44e9b6ecbec96411510b76cc51db",
+      "/app/app/templates/dashboard.html": "ca60b28436b66613a0d762d8b9c1136d28c594c0b962284f72116fb6897fd2b9"
+    },
+    "rollback_image": "sha256:e8adf576a80056767a6522098f5b1ffde26020f1c547b8534dc3b9ecb50e19ba"
+  },
+  "ccnode": {
+    "container": "hospital-ops-dashboard",
+    "running_image": "sha256:a1c8e1e481535b2c7b2b665e05d38abcb0b7bc7064df1acc1a2d6d7316a42745",
+    "status": "running",
+    "config_sha256": "9cd8c5e4050dcbde5bb546f0980848a1323c63489360300a1392369b3cd3d8c1",
+    "layers": [
+      "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+      "sha256:dc8af65e94dc68431087c659ec8fe872bd0554ddbfd8c82fdab7ce035d778857",
+      "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+      "sha256:7283aa26293991a17d79b1cdb1da7786e3242b5caa67439cec6964ee545ff2b8",
+      "sha256:1aaee1f8588ab45fcc4cbe158d9b0058f667cc593e9952048d1e5a0693d93684",
+      "sha256:d550796e26da9a5acd329db7bb293cfefa2da45377e12bd24ea5b49f226d15d5",
+      "sha256:94ca8303440faf1f1d3999f6370f5a63ac3070222ae159da18b3ca0c348985a8",
+      "sha256:352d1bd2c538591440f935194de9c34f9f0d0237414cfc4915302d195e61da40"
+    ],
+    "source_sha256": {
+      "/app/app/bacteria_stats.py": "771ae894871ddb3ddb658372f10ce19521ec44e9b6ecbec96411510b76cc51db",
+      "/app/app/templates/dashboard.html": "ca60b28436b66613a0d762d8b9c1136d28c594c0b962284f72116fb6897fd2b9"
+    },
+    "rollback_image": "sha256:e8adf576a80056767a6522098f5b1ffde26020f1c547b8534dc3b9ecb50e19ba"
+  },
+  "interpretation": "Application config, filesystem layers and modified source hashes match. Image index digests differ because native build gates generated separate build attestations."
+}
